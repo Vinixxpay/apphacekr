@@ -1,0 +1,21 @@
+{
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "durationSeconds": 59.4333333333,
+  "videoCodec": "H.264",
+  "audioCodec": "AAC",
+  "sampleRate": 48000,
+  "fullDecode": "passed",
+  "visualReviewSeconds": [
+    1.2,
+    23.8,
+    24.7,
+    41.3,
+    58.9
+  ],
+  "voice": "original; sem mudança de velocidade",
+  "captions": "Open Sans Regular, brancas, contorno discreto, sem caixas"
+}

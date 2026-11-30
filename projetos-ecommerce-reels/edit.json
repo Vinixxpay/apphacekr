@@ -1,0 +1,64 @@
+{
+  "fps": 30,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "duration": 59.43333333333332,
+  "segments": [
+    {
+      "source": 2545,
+      "start": 0.0,
+      "end": 14.333333333333334,
+      "outputStart": 0,
+      "outputEnd": 14.333333333333334
+    },
+    {
+      "source": 2545,
+      "start": 14.866666666666667,
+      "end": 24.966666666666665,
+      "outputStart": 14.333333333333334,
+      "outputEnd": 24.43333333333333
+    },
+    {
+      "source": 2546,
+      "start": 0.0,
+      "end": 10.166666666666666,
+      "outputStart": 24.43333333333333,
+      "outputEnd": 34.599999999999994
+    },
+    {
+      "source": 2546,
+      "start": 10.5,
+      "end": 14.466666666666667,
+      "outputStart": 34.599999999999994,
+      "outputEnd": 38.56666666666666
+    },
+    {
+      "source": 2546,
+      "start": 14.9,
+      "end": 21.333333333333332,
+      "outputStart": 38.56666666666666,
+      "outputEnd": 44.99999999999999
+    },
+    {
+      "source": 2546,
+      "start": 21.666666666666668,
+      "end": 31.333333333333332,
+      "outputStart": 44.99999999999999,
+      "outputEnd": 54.66666666666666
+    },
+    {
+      "source": 2546,
+      "start": 31.666666666666668,
+      "end": 36.43333333333333,
+      "outputStart": 54.66666666666666,
+      "outputEnd": 59.43333333333332
+    }
+  ],
+  "order": [
+    "IMG_2545.MOV",
+    "IMG_2546.MOV"
+  ],
+  "notes": "Cortes em pausas e no silêncio final. Voz e velocidade naturais. Sem trilha ou elementos gráficos adicionais."
+}
