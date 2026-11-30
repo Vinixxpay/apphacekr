@@ -1,0 +1,23 @@
+{
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "durationSeconds": 39,
+  "videoCodec": "H.264",
+  "audioCodec": "AAC",
+  "audioSampleRate": 48000,
+  "integratedLUFS": -16,
+  "truePeakDBFS": -2.1,
+  "fullDecode": "passed, 1170 frames",
+  "visualReviewSeconds": [
+    1,
+    14.3,
+    20.2,
+    33.3,
+    38.6
+  ],
+  "voice": "Original, velocidade preservada",
+  "cta": "Comenta aqui nesse post, eu quero."
+}

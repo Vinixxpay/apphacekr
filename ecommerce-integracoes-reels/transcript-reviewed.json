@@ -1,0 +1,884 @@
+{
+  "words": [
+    {
+      "text": "mais",
+      "start": 0.0,
+      "end": 0.56,
+      "source": 2550,
+      "sourceStart": 0.0,
+      "sourceEnd": 0.76
+    },
+    {
+      "text": "uma",
+      "start": 0.56,
+      "end": 0.8,
+      "source": 2550,
+      "sourceStart": 0.76,
+      "sourceEnd": 1.0
+    },
+    {
+      "text": "implementação",
+      "start": 0.8,
+      "end": 1.56,
+      "source": 2550,
+      "sourceStart": 1.0,
+      "sourceEnd": 1.76
+    },
+    {
+      "text": "sendo",
+      "start": 1.56,
+      "end": 1.86,
+      "source": 2550,
+      "sourceStart": 1.76,
+      "sourceEnd": 2.06
+    },
+    {
+      "text": "feita,",
+      "start": 1.86,
+      "end": 2.6666666666666665,
+      "source": 2550,
+      "sourceStart": 2.06,
+      "sourceEnd": 3.02
+    },
+    {
+      "text": "com",
+      "start": 2.8066666666666666,
+      "end": 2.966666666666667,
+      "source": 2550,
+      "sourceStart": 4.24,
+      "sourceEnd": 4.4
+    },
+    {
+      "text": "qualidade",
+      "start": 2.966666666666667,
+      "end": 3.5666666666666664,
+      "source": 2550,
+      "sourceStart": 4.4,
+      "sourceEnd": 5.0
+    },
+    {
+      "text": "aqui,",
+      "start": 3.5666666666666664,
+      "end": 3.8466666666666676,
+      "source": 2550,
+      "sourceStart": 5.0,
+      "sourceEnd": 5.28
+    },
+    {
+      "text": "a",
+      "start": 3.866666666666667,
+      "end": 3.9866666666666664,
+      "source": 2550,
+      "sourceStart": 5.3,
+      "sourceEnd": 5.42
+    },
+    {
+      "text": "implementação",
+      "start": 3.9866666666666664,
+      "end": 4.446666666666667,
+      "source": 2550,
+      "sourceStart": 5.42,
+      "sourceEnd": 5.88
+    },
+    {
+      "text": "do",
+      "start": 4.446666666666667,
+      "end": 4.626666666666667,
+      "source": 2550,
+      "sourceStart": 5.88,
+      "sourceEnd": 6.06
+    },
+    {
+      "text": "e-commerce",
+      "start": 4.626666666666667,
+      "end": 5.126666666666667,
+      "source": 2550,
+      "sourceStart": 6.06,
+      "sourceEnd": 6.56
+    },
+    {
+      "text": "e",
+      "start": 5.126666666666667,
+      "end": 5.426666666666668,
+      "source": 2550,
+      "sourceStart": 6.56,
+      "sourceEnd": 6.86
+    },
+    {
+      "text": "o",
+      "start": 5.426666666666668,
+      "end": 5.626666666666667,
+      "source": 2550,
+      "sourceStart": 6.86,
+      "sourceEnd": 7.06
+    },
+    {
+      "text": "marketing,",
+      "start": 5.626666666666667,
+      "end": 5.866666666666667,
+      "source": 2550,
+      "sourceStart": 7.06,
+      "sourceEnd": 7.44
+    },
+    {
+      "text": "O",
+      "start": 6.006666666666668,
+      "end": 6.066666666666668,
+      "source": 2550,
+      "sourceStart": 8.34,
+      "sourceEnd": 8.4
+    },
+    {
+      "text": "sistema",
+      "start": 6.066666666666668,
+      "end": 6.486666666666668,
+      "source": 2550,
+      "sourceStart": 8.4,
+      "sourceEnd": 8.82
+    },
+    {
+      "text": "próprio,",
+      "start": 6.486666666666668,
+      "end": 6.906666666666668,
+      "source": 2550,
+      "sourceStart": 8.82,
+      "sourceEnd": 9.24
+    },
+    {
+      "text": "né,",
+      "start": 6.966666666666669,
+      "end": 7.106666666666667,
+      "source": 2550,
+      "sourceStart": 9.3,
+      "sourceEnd": 9.44
+    },
+    {
+      "text": "consegue",
+      "start": 7.2666666666666675,
+      "end": 7.486666666666668,
+      "source": 2550,
+      "sourceStart": 9.6,
+      "sourceEnd": 9.82
+    },
+    {
+      "text": "fazer",
+      "start": 7.486666666666668,
+      "end": 7.826666666666668,
+      "source": 2550,
+      "sourceStart": 9.82,
+      "sourceEnd": 10.16
+    },
+    {
+      "text": "a",
+      "start": 7.826666666666668,
+      "end": 7.926666666666666,
+      "source": 2550,
+      "sourceStart": 10.16,
+      "sourceEnd": 10.26
+    },
+    {
+      "text": "integração",
+      "start": 7.926666666666666,
+      "end": 8.326666666666668,
+      "source": 2550,
+      "sourceStart": 10.26,
+      "sourceEnd": 10.66
+    },
+    {
+      "text": "de",
+      "start": 8.326666666666668,
+      "end": 8.58666666666667,
+      "source": 2550,
+      "sourceStart": 10.66,
+      "sourceEnd": 10.92
+    },
+    {
+      "text": "pixel,",
+      "start": 8.58666666666667,
+      "end": 9.006666666666668,
+      "source": 2550,
+      "sourceStart": 10.92,
+      "sourceEnd": 11.34
+    },
+    {
+      "text": "integração",
+      "start": 9.22666666666667,
+      "end": 9.76666666666667,
+      "source": 2550,
+      "sourceStart": 11.56,
+      "sourceEnd": 12.1
+    },
+    {
+      "text": "de",
+      "start": 9.76666666666667,
+      "end": 10.446666666666669,
+      "source": 2550,
+      "sourceStart": 12.1,
+      "sourceEnd": 13.08
+    },
+    {
+      "text": "CRM,",
+      "start": 10.446666666666669,
+      "end": 11.226666666666667,
+      "source": 2550,
+      "sourceStart": 13.08,
+      "sourceEnd": 13.86
+    },
+    {
+      "text": "e",
+      "start": 11.466666666666665,
+      "end": 11.506666666666668,
+      "source": 2550,
+      "sourceStart": 14.1,
+      "sourceEnd": 14.14
+    },
+    {
+      "text": "realmente",
+      "start": 11.506666666666668,
+      "end": 11.76666666666667,
+      "source": 2550,
+      "sourceStart": 14.14,
+      "sourceEnd": 14.4
+    },
+    {
+      "text": "deixar",
+      "start": 11.76666666666667,
+      "end": 12.046666666666667,
+      "source": 2550,
+      "sourceStart": 14.4,
+      "sourceEnd": 14.68
+    },
+    {
+      "text": "de",
+      "start": 12.046666666666667,
+      "end": 12.286666666666665,
+      "source": 2550,
+      "sourceStart": 14.68,
+      "sourceEnd": 14.92
+    },
+    {
+      "text": "acordo",
+      "start": 12.286666666666665,
+      "end": 12.566666666666666,
+      "source": 2550,
+      "sourceStart": 14.92,
+      "sourceEnd": 15.2
+    },
+    {
+      "text": "com",
+      "start": 12.566666666666666,
+      "end": 12.76666666666667,
+      "source": 2550,
+      "sourceStart": 15.2,
+      "sourceEnd": 15.4
+    },
+    {
+      "text": "o",
+      "start": 12.76666666666667,
+      "end": 12.866666666666667,
+      "source": 2550,
+      "sourceStart": 15.4,
+      "sourceEnd": 15.5
+    },
+    {
+      "text": "que",
+      "start": 12.866666666666667,
+      "end": 12.986666666666668,
+      "source": 2550,
+      "sourceStart": 15.5,
+      "sourceEnd": 15.62
+    },
+    {
+      "text": "o",
+      "start": 12.986666666666668,
+      "end": 13.016666666666666,
+      "source": 2550,
+      "sourceStart": 15.62,
+      "sourceEnd": 15.649999999999999
+    },
+    {
+      "text": "cliente",
+      "start": 12.986666666666668,
+      "end": 13.866666666666667,
+      "source": 2550,
+      "sourceStart": 15.62,
+      "sourceEnd": 16.5
+    },
+    {
+      "text": "necessita,",
+      "start": 13.866666666666667,
+      "end": 14.5,
+      "source": 2550,
+      "sourceStart": 16.5,
+      "sourceEnd": 17.7
+    },
+    {
+      "text": "Então,",
+      "start": 14.633333333333333,
+      "end": 15.193333333333335,
+      "source": 2550,
+      "sourceStart": 18.5,
+      "sourceEnd": 19.06
+    },
+    {
+      "text": "site",
+      "start": 15.353333333333332,
+      "end": 15.913333333333334,
+      "source": 2550,
+      "sourceStart": 19.22,
+      "sourceEnd": 19.78
+    },
+    {
+      "text": "extremamente",
+      "start": 16.213333333333335,
+      "end": 16.63333333333333,
+      "source": 2550,
+      "sourceStart": 20.48,
+      "sourceEnd": 20.9
+    },
+    {
+      "text": "completo,",
+      "start": 16.63333333333333,
+      "end": 17.13333333333333,
+      "source": 2550,
+      "sourceStart": 20.9,
+      "sourceEnd": 21.42
+    },
+    {
+      "text": "com",
+      "start": 17.326666666666668,
+      "end": 17.566666666666663,
+      "source": 2550,
+      "sourceStart": 21.96,
+      "sourceEnd": 22.2
+    },
+    {
+      "text": "todas",
+      "start": 17.566666666666663,
+      "end": 17.846666666666664,
+      "source": 2550,
+      "sourceStart": 22.2,
+      "sourceEnd": 22.48
+    },
+    {
+      "text": "as",
+      "start": 17.846666666666664,
+      "end": 18.14666666666666,
+      "source": 2550,
+      "sourceStart": 22.48,
+      "sourceEnd": 22.78
+    },
+    {
+      "text": "integrações",
+      "start": 18.14666666666666,
+      "end": 18.626666666666665,
+      "source": 2550,
+      "sourceStart": 22.78,
+      "sourceEnd": 23.26
+    },
+    {
+      "text": "feitas",
+      "start": 18.626666666666665,
+      "end": 19.026666666666664,
+      "source": 2550,
+      "sourceStart": 23.26,
+      "sourceEnd": 23.66
+    },
+    {
+      "text": "com",
+      "start": 19.026666666666664,
+      "end": 19.326666666666668,
+      "source": 2550,
+      "sourceStart": 23.66,
+      "sourceEnd": 23.96
+    },
+    {
+      "text": "sucesso.",
+      "start": 19.326666666666668,
+      "end": 19.86666666666666,
+      "source": 2550,
+      "sourceStart": 23.96,
+      "sourceEnd": 24.94
+    },
+    {
+      "text": "E",
+      "start": 19.88333333333333,
+      "end": 20.263333333333325,
+      "source": 2550,
+      "sourceStart": 27.95,
+      "sourceEnd": 28.33
+    },
+    {
+      "text": "é",
+      "start": 20.263333333333325,
+      "end": 20.52333333333333,
+      "source": 2550,
+      "sourceStart": 28.33,
+      "sourceEnd": 28.59
+    },
+    {
+      "text": "terminando",
+      "start": 20.52333333333333,
+      "end": 21.12333333333333,
+      "source": 2550,
+      "sourceStart": 28.59,
+      "sourceEnd": 29.19
+    },
+    {
+      "text": "um",
+      "start": 21.12333333333333,
+      "end": 21.44333333333333,
+      "source": 2550,
+      "sourceStart": 29.19,
+      "sourceEnd": 29.51
+    },
+    {
+      "text": "e",
+      "start": 21.44333333333333,
+      "end": 21.98333333333333,
+      "source": 2550,
+      "sourceStart": 29.51,
+      "sourceEnd": 30.05
+    },
+    {
+      "text": "começando",
+      "start": 21.98333333333333,
+      "end": 22.363333333333333,
+      "source": 2550,
+      "sourceStart": 30.05,
+      "sourceEnd": 30.43
+    },
+    {
+      "text": "o",
+      "start": 22.363333333333333,
+      "end": 22.52333333333333,
+      "source": 2550,
+      "sourceStart": 30.43,
+      "sourceEnd": 30.59
+    },
+    {
+      "text": "outro,",
+      "start": 22.52333333333333,
+      "end": 22.62333333333333,
+      "source": 2550,
+      "sourceStart": 30.59,
+      "sourceEnd": 30.69
+    },
+    {
+      "text": "mais",
+      "start": 22.84333333333333,
+      "end": 22.903333333333325,
+      "source": 2550,
+      "sourceStart": 30.91,
+      "sourceEnd": 30.97
+    },
+    {
+      "text": "um",
+      "start": 22.903333333333325,
+      "end": 23.06333333333333,
+      "source": 2550,
+      "sourceStart": 30.97,
+      "sourceEnd": 31.13
+    },
+    {
+      "text": "novo",
+      "start": 23.06333333333333,
+      "end": 23.263333333333325,
+      "source": 2550,
+      "sourceStart": 31.13,
+      "sourceEnd": 31.33
+    },
+    {
+      "text": "projeto",
+      "start": 23.263333333333325,
+      "end": 23.583333333333332,
+      "source": 2550,
+      "sourceStart": 31.33,
+      "sourceEnd": 31.65
+    },
+    {
+      "text": "aqui",
+      "start": 23.583333333333332,
+      "end": 23.94333333333333,
+      "source": 2550,
+      "sourceStart": 31.65,
+      "sourceEnd": 32.01
+    },
+    {
+      "text": "da",
+      "start": 23.94333333333333,
+      "end": 24.123333333333324,
+      "source": 2550,
+      "sourceStart": 32.01,
+      "sourceEnd": 32.19
+    },
+    {
+      "text": "loja",
+      "start": 24.123333333333324,
+      "end": 24.38333333333333,
+      "source": 2550,
+      "sourceStart": 32.19,
+      "sourceEnd": 32.45
+    },
+    {
+      "text": "Kollinas,",
+      "start": 24.38333333333333,
+      "end": 24.863333333333333,
+      "source": 2550,
+      "sourceStart": 32.45,
+      "sourceEnd": 32.93
+    },
+    {
+      "text": "onde",
+      "start": 25.116666666666667,
+      "end": 25.196666666666665,
+      "source": 2550,
+      "sourceStart": 33.45,
+      "sourceEnd": 33.53
+    },
+    {
+      "text": "a",
+      "start": 25.196666666666665,
+      "end": 25.296666666666667,
+      "source": 2550,
+      "sourceStart": 33.53,
+      "sourceEnd": 33.63
+    },
+    {
+      "text": "gente",
+      "start": 25.296666666666667,
+      "end": 25.326666666666668,
+      "source": 2550,
+      "sourceStart": 33.63,
+      "sourceEnd": 33.660000000000004
+    },
+    {
+      "text": "vai",
+      "start": 25.296666666666667,
+      "end": 25.496666666666663,
+      "source": 2550,
+      "sourceStart": 33.63,
+      "sourceEnd": 33.83
+    },
+    {
+      "text": "fazer",
+      "start": 25.496666666666663,
+      "end": 25.616666666666667,
+      "source": 2550,
+      "sourceStart": 33.83,
+      "sourceEnd": 33.95
+    },
+    {
+      "text": "a",
+      "start": 25.616666666666667,
+      "end": 25.756666666666668,
+      "source": 2550,
+      "sourceStart": 33.95,
+      "sourceEnd": 34.09
+    },
+    {
+      "text": "mesma",
+      "start": 25.756666666666668,
+      "end": 25.956666666666663,
+      "source": 2550,
+      "sourceStart": 34.09,
+      "sourceEnd": 34.29
+    },
+    {
+      "text": "implementação",
+      "start": 25.956666666666663,
+      "end": 26.876666666666665,
+      "source": 2550,
+      "sourceStart": 34.29,
+      "sourceEnd": 35.21
+    },
+    {
+      "text": "nos",
+      "start": 26.876666666666665,
+      "end": 27.116666666666667,
+      "source": 2550,
+      "sourceStart": 35.21,
+      "sourceEnd": 35.45
+    },
+    {
+      "text": "e-commerce,",
+      "start": 27.116666666666667,
+      "end": 27.756666666666668,
+      "source": 2550,
+      "sourceStart": 35.45,
+      "sourceEnd": 36.09
+    },
+    {
+      "text": "dentro",
+      "start": 28.416666666666664,
+      "end": 28.496666666666663,
+      "source": 2550,
+      "sourceStart": 36.75,
+      "sourceEnd": 36.83
+    },
+    {
+      "text": "das",
+      "start": 28.496666666666663,
+      "end": 28.736666666666665,
+      "source": 2550,
+      "sourceStart": 36.83,
+      "sourceEnd": 37.07
+    },
+    {
+      "text": "plataformas",
+      "start": 28.736666666666665,
+      "end": 29.336666666666666,
+      "source": 2550,
+      "sourceStart": 37.07,
+      "sourceEnd": 37.67
+    },
+    {
+      "text": "também",
+      "start": 29.336666666666666,
+      "end": 29.616666666666667,
+      "source": 2550,
+      "sourceStart": 37.67,
+      "sourceEnd": 37.95
+    },
+    {
+      "text": "lateralizando",
+      "start": 30.436666666666667,
+      "end": 30.89666666666666,
+      "source": 2550,
+      "sourceStart": 38.77,
+      "sourceEnd": 39.23
+    },
+    {
+      "text": "o",
+      "start": 30.89666666666666,
+      "end": 31.016666666666666,
+      "source": 2550,
+      "sourceStart": 39.23,
+      "sourceEnd": 39.35
+    },
+    {
+      "text": "negócio",
+      "start": 31.016666666666666,
+      "end": 31.376666666666665,
+      "source": 2550,
+      "sourceStart": 39.35,
+      "sourceEnd": 39.71
+    },
+    {
+      "text": "dele.",
+      "start": 31.376666666666665,
+      "end": 31.656666666666666,
+      "source": 2550,
+      "sourceStart": 39.71,
+      "sourceEnd": 39.99
+    },
+    {
+      "text": "Então",
+      "start": 31.976666666666674,
+      "end": 32.03666666666666,
+      "source": 2550,
+      "sourceStart": 40.31,
+      "sourceEnd": 40.37
+    },
+    {
+      "text": "a",
+      "start": 32.03666666666666,
+      "end": 32.07666666666667,
+      "source": 2550,
+      "sourceStart": 40.37,
+      "sourceEnd": 40.41
+    },
+    {
+      "text": "gente",
+      "start": 32.07666666666667,
+      "end": 32.236666666666665,
+      "source": 2550,
+      "sourceStart": 40.41,
+      "sourceEnd": 40.57
+    },
+    {
+      "text": "tá",
+      "start": 32.236666666666665,
+      "end": 32.33666666666666,
+      "source": 2550,
+      "sourceStart": 40.57,
+      "sourceEnd": 40.67
+    },
+    {
+      "text": "iniciando",
+      "start": 32.33666666666666,
+      "end": 32.656666666666666,
+      "source": 2550,
+      "sourceStart": 40.67,
+      "sourceEnd": 40.99
+    },
+    {
+      "text": "aqui,",
+      "start": 32.656666666666666,
+      "end": 32.85666666666667,
+      "source": 2550,
+      "sourceStart": 40.99,
+      "sourceEnd": 41.19
+    },
+    {
+      "text": "quando",
+      "start": 33.08333333333333,
+      "end": 33.56333333333333,
+      "source": 2550,
+      "sourceStart": 42.95,
+      "sourceEnd": 43.43
+    },
+    {
+      "text": "finalizar",
+      "start": 33.56333333333333,
+      "end": 34.023333333333326,
+      "source": 2550,
+      "sourceStart": 43.43,
+      "sourceEnd": 43.89
+    },
+    {
+      "text": "vai",
+      "start": 34.023333333333326,
+      "end": 34.18333333333332,
+      "source": 2550,
+      "sourceStart": 43.89,
+      "sourceEnd": 44.05
+    },
+    {
+      "text": "ficar",
+      "start": 34.18333333333332,
+      "end": 34.343333333333334,
+      "source": 2550,
+      "sourceStart": 44.05,
+      "sourceEnd": 44.21
+    },
+    {
+      "text": "mais",
+      "start": 34.343333333333334,
+      "end": 34.60333333333334,
+      "source": 2550,
+      "sourceStart": 44.21,
+      "sourceEnd": 44.47
+    },
+    {
+      "text": "lindo",
+      "start": 34.60333333333334,
+      "end": 34.80333333333333,
+      "source": 2550,
+      "sourceStart": 44.47,
+      "sourceEnd": 44.67
+    },
+    {
+      "text": "ainda.",
+      "start": 34.80333333333333,
+      "end": 35.22333333333334,
+      "source": 2550,
+      "sourceStart": 44.67,
+      "sourceEnd": 45.09
+    },
+    {
+      "text": "E",
+      "start": 35.529999999999994,
+      "end": 35.62999999999999,
+      "source": 2550,
+      "sourceStart": 45.83,
+      "sourceEnd": 45.93
+    },
+    {
+      "text": "é",
+      "start": 35.62999999999999,
+      "end": 35.669999999999995,
+      "source": 2550,
+      "sourceStart": 45.93,
+      "sourceEnd": 45.97
+    },
+    {
+      "text": "isso,",
+      "start": 35.669999999999995,
+      "end": 35.79,
+      "source": 2550,
+      "sourceStart": 45.97,
+      "sourceEnd": 46.09
+    },
+    {
+      "text": "se",
+      "start": 35.87,
+      "end": 35.93,
+      "source": 2550,
+      "sourceStart": 46.17,
+      "sourceEnd": 46.23
+    },
+    {
+      "text": "você",
+      "start": 35.93,
+      "end": 36.10999999999999,
+      "source": 2550,
+      "sourceStart": 46.23,
+      "sourceEnd": 46.41
+    },
+    {
+      "text": "tem",
+      "start": 36.10999999999999,
+      "end": 36.29,
+      "source": 2550,
+      "sourceStart": 46.41,
+      "sourceEnd": 46.59
+    },
+    {
+      "text": "interesse,",
+      "start": 36.29,
+      "end": 36.84999999999999,
+      "source": 2550,
+      "sourceStart": 46.59,
+      "sourceEnd": 47.15
+    },
+    {
+      "text": "comenta",
+      "start": 37.01,
+      "end": 37.23,
+      "source": 2550,
+      "sourceStart": 47.31,
+      "sourceEnd": 47.53
+    },
+    {
+      "text": "aqui",
+      "start": 37.23,
+      "end": 37.550000000000004,
+      "source": 2550,
+      "sourceStart": 47.53,
+      "sourceEnd": 47.85
+    },
+    {
+      "text": "nesse",
+      "start": 37.550000000000004,
+      "end": 37.830000000000005,
+      "source": 2550,
+      "sourceStart": 47.85,
+      "sourceEnd": 48.13
+    },
+    {
+      "text": "post,",
+      "start": 37.830000000000005,
+      "end": 38.21,
+      "source": 2550,
+      "sourceStart": 48.13,
+      "sourceEnd": 48.51
+    },
+    {
+      "text": "eu",
+      "start": 38.309999999999995,
+      "end": 38.46999999999999,
+      "source": 2550,
+      "sourceStart": 48.61,
+      "sourceEnd": 48.77
+    },
+    {
+      "text": "quero.",
+      "start": 38.46999999999999,
+      "end": 38.73,
+      "source": 2550,
+      "sourceStart": 48.77,
+      "sourceEnd": 49.03
+    }
+  ]
+}

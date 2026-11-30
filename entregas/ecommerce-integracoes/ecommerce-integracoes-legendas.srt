@@ -1,0 +1,91 @@
+1
+00:00:00,000 --> 00:00:02,807
+Mais uma implementação sendo feita,
+
+2
+00:00:02,807 --> 00:00:03,867
+Com qualidade aqui,
+
+3
+00:00:03,867 --> 00:00:05,127
+A implementação do e-commerce
+
+4
+00:00:05,127 --> 00:00:06,007
+E o marketing,
+
+5
+00:00:06,007 --> 00:00:07,267
+O sistema próprio, né,
+
+6
+00:00:07,267 --> 00:00:09,227
+Consegue fazer a integração de pixel,
+
+7
+00:00:09,227 --> 00:00:11,467
+Integração de CRM,
+
+8
+00:00:11,467 --> 00:00:12,567
+E realmente deixar de acordo
+
+9
+00:00:12,567 --> 00:00:14,633
+Com o que o cliente necessita,
+
+10
+00:00:14,633 --> 00:00:15,353
+Então,
+
+11
+00:00:15,353 --> 00:00:17,327
+Site extremamente completo,
+
+12
+00:00:17,327 --> 00:00:19,027
+Com todas as integrações feitas
+
+13
+00:00:19,027 --> 00:00:19,883
+Com sucesso.
+
+14
+00:00:19,883 --> 00:00:22,843
+E é terminando um e começando o outro,
+
+15
+00:00:22,843 --> 00:00:25,103
+Mais um novo projeto aqui da loja Kollinas,
+
+16
+00:00:25,117 --> 00:00:25,957
+Onde a gente vai fazer a mesma
+
+17
+00:00:25,957 --> 00:00:27,997
+Implementação nos e-commerce,
+
+18
+00:00:28,417 --> 00:00:29,857
+Dentro das plataformas também
+
+19
+00:00:30,437 --> 00:00:31,897
+Lateralizando o negócio dele.
+
+20
+00:00:31,977 --> 00:00:33,083
+Então a gente tá iniciando aqui,
+
+21
+00:00:33,083 --> 00:00:35,463
+Quando finalizar vai ficar mais lindo ainda.
+
+22
+00:00:35,530 --> 00:00:37,010
+E é isso, se você tem interesse,
+
+23
+00:00:37,010 --> 00:00:38,980
+Comenta aqui nesse post, eu quero.
