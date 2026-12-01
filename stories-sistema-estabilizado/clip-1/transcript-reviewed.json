@@ -1,0 +1,380 @@
+{
+  "words": [
+    {
+      "text": "Mais",
+      "start": 0.0,
+      "end": 0.48666666666666664,
+      "source": 1,
+      "sourceStart": 0.14,
+      "sourceEnd": 0.82
+    },
+    {
+      "text": "um",
+      "start": 0.48666666666666664,
+      "end": 0.6666666666666667,
+      "source": 1,
+      "sourceStart": 0.82,
+      "sourceEnd": 1.0
+    },
+    {
+      "text": "diazão",
+      "start": 0.6666666666666667,
+      "end": 1.0666666666666667,
+      "source": 1,
+      "sourceStart": 1.0,
+      "sourceEnd": 1.4
+    },
+    {
+      "text": "finalizado,",
+      "start": 1.0666666666666667,
+      "end": 1.7066666666666668,
+      "source": 1,
+      "sourceStart": 1.4,
+      "sourceEnd": 2.04
+    },
+    {
+      "text": "graças",
+      "start": 1.866666666666667,
+      "end": 2.1666666666666665,
+      "source": 1,
+      "sourceStart": 2.2,
+      "sourceEnd": 2.5
+    },
+    {
+      "text": "a",
+      "start": 2.1666666666666665,
+      "end": 2.3466666666666667,
+      "source": 1,
+      "sourceStart": 2.5,
+      "sourceEnd": 2.68
+    },
+    {
+      "text": "Deus,",
+      "start": 2.3466666666666667,
+      "end": 2.5999999999999996,
+      "source": 1,
+      "sourceStart": 2.68,
+      "sourceEnd": 2.96
+    },
+    {
+      "text": "e",
+      "start": 2.766666666666666,
+      "end": 2.8466666666666662,
+      "source": 1,
+      "sourceStart": 3.5,
+      "sourceEnd": 3.58
+    },
+    {
+      "text": "com",
+      "start": 2.8466666666666662,
+      "end": 2.9666666666666663,
+      "source": 1,
+      "sourceStart": 3.58,
+      "sourceEnd": 3.7
+    },
+    {
+      "text": "entrega,",
+      "start": 2.9666666666666663,
+      "end": 3.5466666666666664,
+      "source": 1,
+      "sourceStart": 3.7,
+      "sourceEnd": 4.28
+    },
+    {
+      "text": "e",
+      "start": 3.686666666666666,
+      "end": 3.7166666666666663,
+      "source": 1,
+      "sourceStart": 4.42,
+      "sourceEnd": 4.45
+    },
+    {
+      "text": "com",
+      "start": 3.7066666666666666,
+      "end": 3.7866666666666657,
+      "source": 1,
+      "sourceStart": 4.44,
+      "sourceEnd": 4.52
+    },
+    {
+      "text": "início",
+      "start": 3.7866666666666657,
+      "end": 4.006666666666666,
+      "source": 1,
+      "sourceStart": 4.52,
+      "sourceEnd": 4.74
+    },
+    {
+      "text": "de",
+      "start": 4.006666666666666,
+      "end": 4.186666666666666,
+      "source": 1,
+      "sourceStart": 4.74,
+      "sourceEnd": 4.92
+    },
+    {
+      "text": "um",
+      "start": 4.186666666666666,
+      "end": 4.246666666666666,
+      "source": 1,
+      "sourceStart": 4.92,
+      "sourceEnd": 4.98
+    },
+    {
+      "text": "novo",
+      "start": 4.246666666666666,
+      "end": 4.366666666666665,
+      "source": 1,
+      "sourceStart": 4.98,
+      "sourceEnd": 5.1
+    },
+    {
+      "text": "projeto.",
+      "start": 4.366666666666665,
+      "end": 4.786666666666665,
+      "source": 1,
+      "sourceStart": 5.1,
+      "sourceEnd": 5.52
+    },
+    {
+      "text": "Vou",
+      "start": 5.106666666666666,
+      "end": 5.226666666666667,
+      "source": 1,
+      "sourceStart": 6.24,
+      "sourceEnd": 6.36
+    },
+    {
+      "text": "mostrar",
+      "start": 5.226666666666667,
+      "end": 5.446666666666665,
+      "source": 1,
+      "sourceStart": 6.36,
+      "sourceEnd": 6.58
+    },
+    {
+      "text": "aqui",
+      "start": 5.446666666666665,
+      "end": 5.586666666666666,
+      "source": 1,
+      "sourceStart": 6.58,
+      "sourceEnd": 6.72
+    },
+    {
+      "text": "pra",
+      "start": 5.586666666666666,
+      "end": 5.706666666666665,
+      "source": 1,
+      "sourceStart": 6.72,
+      "sourceEnd": 6.84
+    },
+    {
+      "text": "vocês",
+      "start": 5.706666666666665,
+      "end": 5.906666666666666,
+      "source": 1,
+      "sourceStart": 6.84,
+      "sourceEnd": 7.04
+    },
+    {
+      "text": "um",
+      "start": 5.906666666666666,
+      "end": 6.106666666666666,
+      "source": 1,
+      "sourceStart": 7.04,
+      "sourceEnd": 7.24
+    },
+    {
+      "text": "pouco",
+      "start": 6.106666666666666,
+      "end": 6.346666666666666,
+      "source": 1,
+      "sourceStart": 7.24,
+      "sourceEnd": 7.48
+    },
+    {
+      "text": "o",
+      "start": 6.346666666666666,
+      "end": 6.5266666666666655,
+      "source": 1,
+      "sourceStart": 7.48,
+      "sourceEnd": 7.66
+    },
+    {
+      "text": "que",
+      "start": 6.5266666666666655,
+      "end": 6.646666666666665,
+      "source": 1,
+      "sourceStart": 7.66,
+      "sourceEnd": 7.78
+    },
+    {
+      "text": "a",
+      "start": 6.646666666666665,
+      "end": 6.686666666666666,
+      "source": 1,
+      "sourceStart": 7.78,
+      "sourceEnd": 7.82
+    },
+    {
+      "text": "gente",
+      "start": 6.686666666666666,
+      "end": 7.166666666666666,
+      "source": 1,
+      "sourceStart": 7.82,
+      "sourceEnd": 8.3
+    },
+    {
+      "text": "finalizou,",
+      "start": 7.166666666666666,
+      "end": 8.006666666666666,
+      "source": 1,
+      "sourceStart": 8.3,
+      "sourceEnd": 9.64
+    },
+    {
+      "text": "tá",
+      "start": 8.266666666666667,
+      "end": 8.326666666666666,
+      "source": 1,
+      "sourceStart": 9.9,
+      "sourceEnd": 9.96
+    },
+    {
+      "text": "em",
+      "start": 8.326666666666666,
+      "end": 8.446666666666667,
+      "source": 1,
+      "sourceStart": 9.96,
+      "sourceEnd": 10.08
+    },
+    {
+      "text": "50%,",
+      "start": 8.446666666666667,
+      "end": 9.526666666666666,
+      "source": 1,
+      "sourceStart": 10.08,
+      "sourceEnd": 11.16
+    },
+    {
+      "text": "vou",
+      "start": 9.526666666666666,
+      "end": 9.746666666666664,
+      "source": 1,
+      "sourceStart": 11.16,
+      "sourceEnd": 11.38
+    },
+    {
+      "text": "explicar",
+      "start": 9.746666666666664,
+      "end": 10.086666666666668,
+      "source": 1,
+      "sourceStart": 11.38,
+      "sourceEnd": 11.72
+    },
+    {
+      "text": "o",
+      "start": 10.086666666666668,
+      "end": 10.266666666666667,
+      "source": 1,
+      "sourceStart": 11.72,
+      "sourceEnd": 11.9
+    },
+    {
+      "text": "porquê",
+      "start": 10.266666666666667,
+      "end": 10.826666666666666,
+      "source": 1,
+      "sourceStart": 11.9,
+      "sourceEnd": 12.46
+    },
+    {
+      "text": "e",
+      "start": 10.826666666666666,
+      "end": 10.986666666666666,
+      "source": 1,
+      "sourceStart": 12.46,
+      "sourceEnd": 12.62
+    },
+    {
+      "text": "o",
+      "start": 10.986666666666666,
+      "end": 11.106666666666664,
+      "source": 1,
+      "sourceStart": 12.62,
+      "sourceEnd": 12.74
+    },
+    {
+      "text": "novo",
+      "start": 11.106666666666664,
+      "end": 11.266666666666667,
+      "source": 1,
+      "sourceStart": 12.74,
+      "sourceEnd": 12.9
+    },
+    {
+      "text": "que",
+      "start": 11.266666666666667,
+      "end": 11.406666666666665,
+      "source": 1,
+      "sourceStart": 12.9,
+      "sourceEnd": 13.04
+    },
+    {
+      "text": "a",
+      "start": 11.406666666666665,
+      "end": 11.446666666666667,
+      "source": 1,
+      "sourceStart": 13.04,
+      "sourceEnd": 13.08
+    },
+    {
+      "text": "gente",
+      "start": 11.446666666666667,
+      "end": 11.586666666666668,
+      "source": 1,
+      "sourceStart": 13.08,
+      "sourceEnd": 13.22
+    },
+    {
+      "text": "tá",
+      "start": 11.586666666666668,
+      "end": 11.746666666666664,
+      "source": 1,
+      "sourceStart": 13.22,
+      "sourceEnd": 13.38
+    },
+    {
+      "text": "iniciando",
+      "start": 11.746666666666664,
+      "end": 12.206666666666665,
+      "source": 1,
+      "sourceStart": 13.38,
+      "sourceEnd": 13.84
+    },
+    {
+      "text": "agora,",
+      "start": 12.206666666666665,
+      "end": 12.486666666666666,
+      "source": 1,
+      "sourceStart": 13.84,
+      "sourceEnd": 14.12
+    },
+    {
+      "text": "tá",
+      "start": 12.726666666666665,
+      "end": 12.826666666666666,
+      "source": 1,
+      "sourceStart": 14.36,
+      "sourceEnd": 14.46
+    },
+    {
+      "text": "bem?",
+      "start": 12.826666666666666,
+      "end": 12.946666666666667,
+      "source": 1,
+      "sourceStart": 14.46,
+      "sourceEnd": 14.58
+    }
+  ]
+}

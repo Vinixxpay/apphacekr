@@ -1,0 +1,45 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Open Sans,60,&H00FFFFFF,&H00FFFFFF,&H00232323,&H70000000,0,0,0,0,100,100,0,0,1,1.5,1,5,90,90,340,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.59,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}Esse aqui foi o projeto
+Dialogue: 0,0:00:01.59,0:00:03.71,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}Que a gente finalizou, tá vendo?
+Dialogue: 0,0:00:03.71,0:00:05.45,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}Eu disse que foi 50% porque
+Dialogue: 0,0:00:05.45,0:00:06.37,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}A gente também vai começar
+Dialogue: 0,0:00:06.37,0:00:07.91,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}A implementar agora o marketing.
+Dialogue: 0,0:00:07.91,0:00:09.53,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}A gente fez o e-commerce de acordo
+Dialogue: 0,0:00:09.53,0:00:11.20,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}Com o que a cliente precisava
+Dialogue: 0,0:00:11.20,0:00:13.15,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}E por isso ela nos procurou
+Dialogue: 0,0:00:13.15,0:00:14.63,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}Para ter um sistema próprio,
+Dialogue: 0,0:00:14.63,0:00:16.65,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}Não precisar de algumas plataformas já
+Dialogue: 0,0:00:16.65,0:00:18.05,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}Prontas que não entrega realmente
+Dialogue: 0,0:00:18.05,0:00:19.11,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}O que você necessita.
+Dialogue: 0,0:00:19.11,0:00:20.55,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}Então a gente consegue implementar
+Dialogue: 0,0:00:20.55,0:00:22.33,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}Dentro da área administrativa coisas
+Dialogue: 0,0:00:22.33,0:00:25.35,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}Que você precisa de fato no dia a dia.
+Dialogue: 0,0:00:25.57,0:00:26.85,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}Então finalizou esse site aqui,
+Dialogue: 0,0:00:26.85,0:00:28.23,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}Ficou maravilhoso.
+Dialogue: 0,0:00:28.23,0:00:32.14,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}E esse novo projeto é esse aqui, ó,
+Dialogue: 0,0:00:32.25,0:00:33.29,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}Da loja Kollinas,
+Dialogue: 0,0:00:33.29,0:00:34.75,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}Onde vamos fazer toda a implementação
+Dialogue: 0,0:00:34.75,0:00:36.25,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}Do e-commerce próprio,
+Dialogue: 0,0:00:36.43,0:00:37.85,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}Para ter uma base mais sólida,
+Dialogue: 0,0:00:37.85,0:00:40.89,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}E conseguir ter as ferramentas
+Dialogue: 0,0:00:40.89,0:00:42.79,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}Que realmente a gente precisa pra vender,
+Dialogue: 0,0:00:42.79,0:00:44.27,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}Pra vender mais, enfim,
+Dialogue: 0,0:00:44.47,0:00:45.47,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}Pra fazer remarketing,
+Dialogue: 0,0:00:45.50,0:00:47.04,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}Mas é só um escopo,
+Dialogue: 0,0:00:47.04,0:00:47.64,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}Tá no início,
+Dialogue: 0,0:00:47.64,0:00:49.44,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}É só pra uma apresentação aí,
+Dialogue: 0,0:00:49.44,0:00:51.62,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}Vai mudar bastante coisa ainda e também
+Dialogue: 0,0:00:51.62,0:00:53.56,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}Vai fazer a implementação do marketing aí
+Dialogue: 0,0:00:53.56,0:00:56.22,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}E lateralizar algumas dessas lojas pro
+Dialogue: 0,0:00:56.22,0:00:58.68,Caption,,0,0,0,,{\an5\pos(540,1510)\fad(45,65)}TikTok Shop e também Shopee.

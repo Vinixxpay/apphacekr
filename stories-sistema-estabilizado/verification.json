@@ -1,0 +1,45 @@
+{
+  "deliveries": [
+    {
+      "story": 1,
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "duration": 13.2,
+      "integratedLUFS": -15.5,
+      "truePeakDBFS": -1.4,
+      "fullDecode": "passed, 395 frames",
+      "visualReviewSeconds": [
+        3.5,
+        9,
+        12
+      ],
+      "visualArtifacts": "checked frames clean",
+      "fixedStabilizationZoomPercent": 4.270133
+    },
+    {
+      "story": 2,
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "duration": 58.7,
+      "integratedLUFS": -15.9,
+      "truePeakDBFS": -1.3,
+      "fullDecode": "passed, 1761 frames",
+      "visualReviewSeconds": [
+        3,
+        27.7,
+        29.8,
+        40,
+        58.3
+      ],
+      "visualArtifacts": "checked frames clean",
+      "fixedStabilizationZoomPercent": 1.809002
+    }
+  ],
+  "retake": "Retirada primeira tentativa; segunda apresentação completa da Kollinas preservada a partir de 47,7 s do original."
+}

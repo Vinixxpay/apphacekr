@@ -1,0 +1,12 @@
+[0:v]setsar=1,split=4[s0][s1][s2][s3];
+[s0]trim=start_frame=10:end_frame=88,setpts=PTS-STARTPTS[v0];
+[1:a]atrim=start=0.3333333333333333:end=2.933333333333333,asetpts=PTS-STARTPTS,afade=t=in:d=0.006,afade=t=out:st=2.594:d=0.006,aformat=sample_rates=48000:channel_layouts=stereo[a0];
+[s1]trim=start_frame=100:end_frame=168,setpts=PTS-STARTPTS[v1];
+[1:a]atrim=start=3.3333333333333335:end=5.6,asetpts=PTS-STARTPTS,afade=t=in:d=0.006,afade=t=out:st=2.2606666666666664:d=0.006,aformat=sample_rates=48000:channel_layouts=stereo[a1];
+[s2]trim=start_frame=180:end_frame=273,setpts=PTS-STARTPTS[v2];
+[1:a]atrim=start=6.0:end=9.1,asetpts=PTS-STARTPTS,afade=t=in:d=0.006,afade=t=out:st=3.094:d=0.006,aformat=sample_rates=48000:channel_layouts=stereo[a2];
+[s3]trim=start_frame=288:end_frame=444,setpts=PTS-STARTPTS[v3];
+[1:a]atrim=start=9.6:end=14.8,asetpts=PTS-STARTPTS,afade=t=in:d=0.006,afade=t=out:st=5.194000000000001:d=0.006,aformat=sample_rates=48000:channel_layouts=stereo[a3];
+[v0][a0][v1][a1][v2][a2][v3][a3]concat=n=4:v=1:a=1[vc][ac];
+[vc]ass=filename=/workspace/apphacekr/stories-sistema-estabilizado/clip-1/captions.ass:fontsdir=/workspace/apphacekr/stories-sistema-estabilizado/public/fonts[v];
+[ac]highpass=f=75,afftdn=nf=-45:nr=5:tn=1,acompressor=threshold=0.1:ratio=2:attack=15:release=180,loudnorm=I=-16:TP=-1.5:LRA=9,aresample=48000[a]
