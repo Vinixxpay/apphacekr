@@ -1,0 +1,31 @@
+{
+  "startsWith": "Demonstração do sistema",
+  "endsWith": "Apresentador convidando a comentar eu quero",
+  "introductionIncluded": false,
+  "durationSeconds": 73.638,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": "30/1",
+  "videoCodec": "h264",
+  "audioCodec": "aac",
+  "sampleRate": "48000",
+  "fullDecode": "passed, 2209 frames",
+  "integratedLUFS": -16.6,
+  "truePeakDBFS": -4.2,
+  "visualReviewSeconds": [
+    0.8,
+    29.5,
+    58.4,
+    59.3,
+    71.3,
+    73.1
+  ],
+  "palette": [
+    "#0131CD",
+    "#FFFFFF",
+    "#B9FC01"
+  ],
+  "voice": "Original, sem alteração de velocidade"
+}

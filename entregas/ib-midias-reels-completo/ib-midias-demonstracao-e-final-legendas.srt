@@ -1,0 +1,171 @@
+1
+00:00:00,000 --> 00:00:01,590
+Esse aqui foi o projeto
+
+2
+00:00:01,590 --> 00:00:03,710
+Que a gente finalizou, tá vendo?
+
+3
+00:00:03,710 --> 00:00:05,450
+Eu disse que foi 50% porque
+
+4
+00:00:05,450 --> 00:00:06,370
+A gente também vai começar
+
+5
+00:00:06,370 --> 00:00:07,910
+A implementar agora o marketing.
+
+6
+00:00:07,910 --> 00:00:09,530
+A gente fez o e-commerce de acordo
+
+7
+00:00:09,530 --> 00:00:11,200
+Com o que a cliente precisava
+
+8
+00:00:11,200 --> 00:00:13,150
+E por isso ela nos procurou
+
+9
+00:00:13,150 --> 00:00:14,630
+Para ter um sistema próprio,
+
+10
+00:00:14,630 --> 00:00:16,650
+Não precisar de algumas plataformas já
+
+11
+00:00:16,650 --> 00:00:18,050
+Prontas que não entrega realmente
+
+12
+00:00:18,050 --> 00:00:19,110
+O que você necessita.
+
+13
+00:00:19,110 --> 00:00:20,550
+Então a gente consegue implementar
+
+14
+00:00:20,550 --> 00:00:22,330
+Dentro da área administrativa coisas
+
+15
+00:00:22,330 --> 00:00:25,350
+Que você precisa de fato no dia a dia.
+
+16
+00:00:25,570 --> 00:00:26,850
+Então finalizou esse site aqui,
+
+17
+00:00:26,850 --> 00:00:28,233
+Ficou maravilhoso.
+
+18
+00:00:28,233 --> 00:00:32,137
+E esse novo projeto é esse aqui, ó,
+
+19
+00:00:32,247 --> 00:00:33,287
+Da loja Kollinas,
+
+20
+00:00:33,287 --> 00:00:34,747
+Onde vamos fazer toda a implementação
+
+21
+00:00:34,747 --> 00:00:36,247
+Do e-commerce próprio,
+
+22
+00:00:36,427 --> 00:00:37,847
+Para ter uma base mais sólida,
+
+23
+00:00:37,847 --> 00:00:40,887
+E conseguir ter as ferramentas
+
+24
+00:00:40,887 --> 00:00:42,787
+Que realmente a gente precisa pra vender,
+
+25
+00:00:42,787 --> 00:00:44,273
+Pra vender mais, enfim,
+
+26
+00:00:44,473 --> 00:00:45,473
+Pra fazer remarketing,
+
+27
+00:00:45,500 --> 00:00:47,040
+Mas é só um escopo,
+
+28
+00:00:47,040 --> 00:00:47,640
+Tá no início,
+
+29
+00:00:47,640 --> 00:00:49,440
+É só pra uma apresentação aí,
+
+30
+00:00:49,440 --> 00:00:51,620
+Vai mudar bastante coisa ainda e também
+
+31
+00:00:51,620 --> 00:00:53,560
+Vai fazer a implementação do marketing aí
+
+32
+00:00:53,560 --> 00:00:56,220
+E lateralizar algumas dessas lojas pro
+
+33
+00:00:56,220 --> 00:00:58,680
+TikTok Shop e também Shopee.
+
+34
+00:00:58,700 --> 00:01:00,620
+E se você ficou interessado
+
+35
+00:01:00,620 --> 00:01:02,140
+E quer entender um pouco mais
+
+36
+00:01:02,140 --> 00:01:04,000
+Sobre e-commerce próprio,
+
+37
+00:01:04,000 --> 00:01:05,920
+Marketing ou lateralizar seu negócio
+
+38
+00:01:05,920 --> 00:01:06,700
+Para dentro das plataformas,
+
+39
+00:01:07,080 --> 00:01:08,947
+Como Shopee e TikTok Shop
+
+40
+00:01:08,947 --> 00:01:10,167
+E outras plataformas,
+
+41
+00:01:10,167 --> 00:01:11,607
+Comenta “eu quero” aqui nesse post
+
+42
+00:01:11,607 --> 00:01:12,647
+Que eu vou te explicar
+
+43
+00:01:12,647 --> 00:01:13,613
+Como é que funciona.

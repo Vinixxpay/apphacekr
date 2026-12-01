@@ -1,0 +1,183 @@
+{
+  "fps": 30,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "duration": 73.63333333333334,
+  "includedClips": [
+    2,
+    3
+  ],
+  "introductionIncluded": false,
+  "clips": [
+    {
+      "fps": 30,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "duration": 58.7,
+      "export": "story-2-sistema-hd.mp4",
+      "subtitleY": 1510,
+      "segments": [
+        {
+          "source": 2,
+          "start": 0.5,
+          "end": 3.7,
+          "outputStart": 0,
+          "outputEnd": 3.2
+        },
+        {
+          "source": 2,
+          "start": 4.0,
+          "end": 8.5,
+          "outputStart": 3.2,
+          "outputEnd": 7.699999999999999
+        },
+        {
+          "source": 2,
+          "start": 8.8,
+          "end": 12.3,
+          "outputStart": 7.7,
+          "outputEnd": 11.2
+        },
+        {
+          "source": 2,
+          "start": 12.7,
+          "end": 18.533333333333335,
+          "outputStart": 11.2,
+          "outputEnd": 17.033333333333335
+        },
+        {
+          "source": 2,
+          "start": 18.733333333333334,
+          "end": 29.933333333333334,
+          "outputStart": 17.033333333333335,
+          "outputEnd": 28.233333333333334
+        },
+        {
+          "source": 2,
+          "start": 47.7,
+          "end": 49.233333333333334,
+          "outputStart": 28.233333333333334,
+          "outputEnd": 29.766666666666666
+        },
+        {
+          "source": 2,
+          "start": 49.4,
+          "end": 58.9,
+          "outputStart": 29.766666666666666,
+          "outputEnd": 39.26666666666666
+        },
+        {
+          "source": 2,
+          "start": 59.3,
+          "end": 63.5,
+          "outputStart": 39.266666666666666,
+          "outputEnd": 43.46666666666667
+        },
+        {
+          "source": 2,
+          "start": 63.733333333333334,
+          "end": 65.5,
+          "outputStart": 43.46666666666667,
+          "outputEnd": 45.233333333333334
+        },
+        {
+          "source": 2,
+          "start": 65.83333333333333,
+          "end": 79.3,
+          "outputStart": 45.233333333333334,
+          "outputEnd": 58.7
+        }
+      ],
+      "removed": [
+        [
+          3.7,
+          4.0
+        ],
+        [
+          8.5,
+          8.8
+        ],
+        [
+          12.3,
+          12.7
+        ],
+        [
+          18.533333333333335,
+          18.733333333333334
+        ],
+        [
+          29.933333333333334,
+          47.7
+        ],
+        [
+          49.233333333333334,
+          49.4
+        ],
+        [
+          58.9,
+          59.3
+        ],
+        [
+          63.5,
+          63.733333333333334
+        ],
+        [
+          65.5,
+          65.83333333333333
+        ]
+      ],
+      "stabilization": {
+        "smoothing": 20,
+        "maxshift": 35,
+        "maxangle": 0.018,
+        "optzoom": 1,
+        "interpolation": "bicubic"
+      },
+      "note": "Retirada a primeira apresentação repetida da Kollinas e o anúncio redundante que a precedia; mantida a segunda tentativa completa e as condições de projeto ainda em desenvolvimento.",
+      "clip": 2
+    },
+    {
+      "clip": 3,
+      "duration": 14.933333333333334,
+      "segments": [
+        {
+          "source": 3,
+          "start": 0.9,
+          "end": 10.266666666666667,
+          "outputStart": 0,
+          "outputEnd": 9.366666666666667
+        },
+        {
+          "source": 3,
+          "start": 10.5,
+          "end": 12.466666666666667,
+          "outputStart": 9.366666666666667,
+          "outputEnd": 11.333333333333336
+        },
+        {
+          "source": 3,
+          "start": 12.666666666666666,
+          "end": 16.266666666666666,
+          "outputStart": 11.333333333333334,
+          "outputEnd": 14.933333333333335
+        }
+      ],
+      "subtitleY": 1600,
+      "sourceName": "IMG_2584.MOV"
+    }
+  ],
+  "colors": {
+    "blue": "#0131CD",
+    "white": "#FFFFFF",
+    "lime": "#B9FC01"
+  },
+  "hook": "Sua loja precisa de um sistema próprio?",
+  "hookEnd": 3.5,
+  "ctaStart": 70.16666666666667,
+  "cta": "Comente “eu quero”",
+  "export": "ib-midias-demonstracao-e-final.mp4"
+}
