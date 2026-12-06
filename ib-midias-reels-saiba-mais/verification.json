@@ -1,0 +1,24 @@
+{
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": "30/1",
+  "durationSeconds": 69.705,
+  "videoCodec": "h264",
+  "audioCodec": "aac",
+  "fullDecode": "passed, 2091 frames",
+  "integratedLUFS": -16.7,
+  "truePeakDBFS": -4.0,
+  "visualReviewSeconds": [
+    0.8,
+    28.8,
+    30.6,
+    67.2,
+    69.2
+  ],
+  "closingCommentRequestRemoved": true,
+  "cta": "CLIQUE EM SAIBA MAIS",
+  "Kollinas": "Tomada alternativa fluida preservando a apresentação da loja e a explicação seguinte",
+  "audioReviewTranscription": "28 33.7 e esse outro projeto é esse aqui ó da loja colinas onde vamos fazer toda a implementação do Ecom S Pro\n65.6 69.7 Tiktok Shop e outras plataformas que eu vou te explicar como funciona."
+}

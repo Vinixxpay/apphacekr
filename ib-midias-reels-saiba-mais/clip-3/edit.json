@@ -1,0 +1,30 @@
+{
+  "clip": 3,
+  "duration": 13.0,
+  "segments": [
+    {
+      "source": 3,
+      "start": 0.9,
+      "end": 10.266666666666667,
+      "outputStart": 0,
+      "outputEnd": 9.366666666666667
+    },
+    {
+      "source": 3,
+      "start": 10.5,
+      "end": 12.466666666666667,
+      "outputStart": 9.366666666666667,
+      "outputEnd": 11.333333333333336
+    },
+    {
+      "source": 3,
+      "start": 14.6,
+      "end": 16.266666666666666,
+      "outputStart": 11.333333333333334,
+      "outputEnd": 13.000000000000002
+    }
+  ],
+  "subtitleY": 1600,
+  "sourceName": "IMG_2584.MOV",
+  "note": "Removido o pedido para comentar eu quero; mantido eu vou te explicar como funciona."
+}
