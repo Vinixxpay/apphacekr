@@ -1,0 +1,14 @@
+{
+  "duration": 30,
+  "frames": 900,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "videoCodec": "h264",
+  "audioCodec": "aac",
+  "originalAudio": false,
+  "fullDecode": "passed",
+  "visualReview": "passed",
+  "integratedLUFS": -18.2,
+  "truePeakDBFS": -1.2
+}
