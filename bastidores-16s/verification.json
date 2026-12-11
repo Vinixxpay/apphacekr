@@ -1,0 +1,32 @@
+{
+  "outputs": {
+    "ib-midias-bastidores-16s.mp4": {
+      "duration": 16,
+      "frames": 480,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "fps": "30/1",
+      "codecs": [
+        "h264",
+        "aac"
+      ]
+    },
+    "ib-midias-bastidores-16s-sem-trilha.mp4": {
+      "duration": 16,
+      "frames": 480,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "fps": "30/1",
+      "codecs": [
+        "h264"
+      ]
+    }
+  },
+  "visualReview": "passed",
+  "fullDecode": "passed",
+  "sourceAudio": false
+}

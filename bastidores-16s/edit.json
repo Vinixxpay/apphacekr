@@ -1,0 +1,132 @@
+{
+  "sourceName": "VID_20261211_085621.mp4",
+  "sourceDuration": 481.1,
+  "sourceHasAudio": false,
+  "fps": 30,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "duration": 16.0,
+  "shots": [
+    {
+      "index": 0,
+      "sourceStart": 130,
+      "sourceEnd": 134,
+      "duration": 2,
+      "speed": 2.0,
+      "frames": 60,
+      "crop": [
+        120,
+        320,
+        900,
+        1600
+      ],
+      "outputStart": 0,
+      "outputEnd": 2,
+      "action": "digitando"
+    },
+    {
+      "index": 1,
+      "sourceStart": 57,
+      "sourceEnd": 61,
+      "duration": 3,
+      "speed": 1.3333333333333333,
+      "frames": 90,
+      "crop": [
+        324,
+        576,
+        756,
+        1344
+      ],
+      "outputStart": 2,
+      "outputEnd": 5,
+      "action": "celular"
+    },
+    {
+      "index": 2,
+      "sourceStart": 316.5,
+      "sourceEnd": 319.5,
+      "duration": 2,
+      "speed": 1.5,
+      "frames": 60,
+      "crop": [
+        216,
+        384,
+        864,
+        1536
+      ],
+      "outputStart": 5,
+      "outputEnd": 7,
+      "action": "analisando"
+    },
+    {
+      "index": 3,
+      "sourceStart": 280,
+      "sourceEnd": 285,
+      "duration": 2,
+      "speed": 2.5,
+      "frames": 60,
+      "crop": [
+        0,
+        576,
+        756,
+        1344
+      ],
+      "outputStart": 7,
+      "outputEnd": 9,
+      "action": "teclado"
+    },
+    {
+      "index": 4,
+      "sourceStart": 350,
+      "sourceEnd": 353,
+      "duration": 2,
+      "speed": 1.5,
+      "frames": 60,
+      "crop": [
+        120,
+        576,
+        756,
+        1344
+      ],
+      "outputStart": 9,
+      "outputEnd": 11,
+      "action": "analise das telas"
+    },
+    {
+      "index": 5,
+      "sourceStart": 166,
+      "sourceEnd": 171,
+      "duration": 2.5,
+      "speed": 2.0,
+      "frames": 75,
+      "crop": [
+        216,
+        384,
+        864,
+        1536
+      ],
+      "outputStart": 11,
+      "outputEnd": 13.5,
+      "action": "sistema"
+    },
+    {
+      "index": 6,
+      "sourceStart": 452,
+      "sourceEnd": 457,
+      "duration": 2.5,
+      "speed": 2.0,
+      "frames": 75,
+      "crop": [
+        120,
+        320,
+        900,
+        1600
+      ],
+      "outputStart": 13.5,
+      "outputEnd": 16.0,
+      "action": "trabalhando"
+    }
+  ]
+}
