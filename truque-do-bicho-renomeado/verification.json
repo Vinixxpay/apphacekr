@@ -1,0 +1,16 @@
+{
+  "duration": 64.166667,
+  "frames": 1925,
+  "resolution": [
+    1920,
+    1256
+  ],
+  "fps": 30,
+  "videoCodec": "h264",
+  "audioCodec": "aac",
+  "audioPreserved": true,
+  "audioSHA256": "SHA256=8bc28d262aa8fdd5fdff92ec069c0cb05d651364337a03117dfb391fd565efc1",
+  "fullDecode": "passed",
+  "visualReview": "passed",
+  "newBrand": "Truque do Bicho"
+}

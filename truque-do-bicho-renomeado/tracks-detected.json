@@ -1,0 +1,2164 @@
+[
+  {
+    "time": 0.0,
+    "browserHeight": 0
+  },
+  {
+    "time": 0.25,
+    "browserHeight": 0
+  },
+  {
+    "time": 0.5,
+    "browserHeight": 0
+  },
+  {
+    "time": 0.75,
+    "browserHeight": 0
+  },
+  {
+    "time": 1.0,
+    "browserHeight": 0
+  },
+  {
+    "time": 1.25,
+    "browserHeight": 0
+  },
+  {
+    "time": 1.5,
+    "browserHeight": 106,
+    "course": {
+      "x": 418.0,
+      "y": 274.0,
+      "scale": 0.88,
+      "score": 0.905
+    }
+  },
+  {
+    "time": 1.75,
+    "browserHeight": 103,
+    "header": {
+      "x": 410.0,
+      "y": 118.0,
+      "scale": 0.88,
+      "score": 0.98
+    },
+    "course": {
+      "x": 415.0,
+      "y": 252.0,
+      "scale": 0.88,
+      "score": 0.954
+    }
+  },
+  {
+    "time": 2.0,
+    "browserHeight": 69,
+    "header": {
+      "x": 405.0,
+      "y": 85.0,
+      "scale": 0.98,
+      "score": 0.96
+    },
+    "course": {
+      "x": 410.0,
+      "y": 230.0,
+      "scale": 0.98,
+      "score": 0.928
+    }
+  },
+  {
+    "time": 2.25,
+    "browserHeight": 23,
+    "header": {
+      "x": 398.0,
+      "y": 44.0,
+      "scale": 0.98,
+      "score": 0.953
+    },
+    "course": {
+      "x": 405.0,
+      "y": 202.0,
+      "scale": 0.98,
+      "score": 0.906
+    }
+  },
+  {
+    "time": 2.5,
+    "browserHeight": 0,
+    "header": {
+      "x": 388.0,
+      "y": 31.0,
+      "scale": 1.08,
+      "score": 0.976
+    },
+    "course": {
+      "x": 395.0,
+      "y": 195.0,
+      "scale": 1.08,
+      "score": 0.945
+    }
+  },
+  {
+    "time": 2.75,
+    "browserHeight": 0,
+    "header": {
+      "x": 378.0,
+      "y": 23.0,
+      "scale": 1.08,
+      "score": 0.965
+    },
+    "course": {
+      "x": 387.0,
+      "y": 190.0,
+      "scale": 1.08,
+      "score": 0.952
+    }
+  },
+  {
+    "time": 3.0,
+    "browserHeight": 0,
+    "header": {
+      "x": 377.0,
+      "y": 26.0,
+      "scale": 1.08,
+      "score": 0.984
+    },
+    "course": {
+      "x": 387.0,
+      "y": 194.0,
+      "scale": 1.08,
+      "score": 0.969
+    }
+  },
+  {
+    "time": 3.25,
+    "browserHeight": 0,
+    "header": {
+      "x": 374.0,
+      "y": 32.0,
+      "scale": 1.08,
+      "score": 0.972
+    },
+    "course": {
+      "x": 383.0,
+      "y": 197.0,
+      "scale": 1.08,
+      "score": 0.956
+    }
+  },
+  {
+    "time": 3.5,
+    "browserHeight": 22,
+    "header": {
+      "x": 380.0,
+      "y": 44.0,
+      "scale": 1.08,
+      "score": 0.981
+    },
+    "course": {
+      "x": 388.0,
+      "y": 207.0,
+      "scale": 1.08,
+      "score": 0.956
+    }
+  },
+  {
+    "time": 3.75,
+    "browserHeight": 32,
+    "header": {
+      "x": 382.0,
+      "y": 53.0,
+      "scale": 1.08,
+      "score": 0.967
+    },
+    "course": {
+      "x": 390.0,
+      "y": 212.0,
+      "scale": 1.08,
+      "score": 0.886
+    }
+  },
+  {
+    "time": 4.0,
+    "browserHeight": 24,
+    "header": {
+      "x": 380.0,
+      "y": 45.0,
+      "scale": 1.08,
+      "score": 0.973
+    },
+    "course": {
+      "x": 388.0,
+      "y": 206.0,
+      "scale": 1.08,
+      "score": 0.938
+    }
+  },
+  {
+    "time": 4.25,
+    "browserHeight": 29,
+    "header": {
+      "x": 378.0,
+      "y": 50.0,
+      "scale": 1.08,
+      "score": 0.967
+    },
+    "course": {
+      "x": 391.0,
+      "y": 210.0,
+      "scale": 0.98,
+      "score": 0.939
+    }
+  },
+  {
+    "time": 4.5,
+    "browserHeight": 31,
+    "header": {
+      "x": 383.0,
+      "y": 54.0,
+      "scale": 0.98,
+      "score": 0.964
+    },
+    "course": {
+      "x": 394.0,
+      "y": 211.0,
+      "scale": 0.98,
+      "score": 0.953
+    }
+  },
+  {
+    "time": 4.75,
+    "browserHeight": 31,
+    "header": {
+      "x": 387.0,
+      "y": 54.0,
+      "scale": 0.98,
+      "score": 0.976
+    },
+    "course": {
+      "x": 397.0,
+      "y": 209.0,
+      "scale": 0.98,
+      "score": 0.967
+    }
+  },
+  {
+    "time": 5.0,
+    "browserHeight": 37,
+    "header": {
+      "x": 386.0,
+      "y": 59.0,
+      "scale": 0.98,
+      "score": 0.989
+    },
+    "course": {
+      "x": 397.0,
+      "y": 211.0,
+      "scale": 0.98,
+      "score": 0.994
+    }
+  },
+  {
+    "time": 5.25,
+    "browserHeight": 58,
+    "header": {
+      "x": 389.0,
+      "y": 78.0,
+      "scale": 0.98,
+      "score": 0.967
+    },
+    "course": {
+      "x": 406.0,
+      "y": 303.0,
+      "scale": 0.88,
+      "score": 0.892
+    }
+  },
+  {
+    "time": 5.5,
+    "browserHeight": 72,
+    "header": {
+      "x": 393.0,
+      "y": 91.0,
+      "scale": 0.88,
+      "score": 0.963
+    },
+    "course": {
+      "x": 408.0,
+      "y": 310.0,
+      "scale": 0.78,
+      "score": 0.894
+    }
+  },
+  {
+    "time": 5.75,
+    "browserHeight": 76,
+    "header": {
+      "x": 399.0,
+      "y": 93.0,
+      "scale": 0.98,
+      "score": 0.957
+    },
+    "course": {
+      "x": 407.0,
+      "y": 234.0,
+      "scale": 0.98,
+      "score": 0.934
+    }
+  },
+  {
+    "time": 6.0,
+    "browserHeight": 47,
+    "header": {
+      "x": 395.0,
+      "y": 67.0,
+      "scale": 0.98,
+      "score": 0.974
+    },
+    "course": {
+      "x": 403.0,
+      "y": 215.0,
+      "scale": 0.98,
+      "score": 0.97
+    }
+  },
+  {
+    "time": 6.25,
+    "browserHeight": 35,
+    "header": {
+      "x": 388.0,
+      "y": 54.0,
+      "scale": 0.98,
+      "score": 0.98
+    },
+    "course": {
+      "x": 396.0,
+      "y": 206.0,
+      "scale": 0.98,
+      "score": 0.964
+    }
+  },
+  {
+    "time": 6.5,
+    "browserHeight": 38,
+    "header": {
+      "x": 405.0,
+      "y": 58.0,
+      "scale": 0.98,
+      "score": 0.966
+    },
+    "course": {
+      "x": 408.0,
+      "y": 211.0,
+      "scale": 0.98,
+      "score": 0.94
+    }
+  },
+  {
+    "time": 6.75,
+    "browserHeight": 41,
+    "header": {
+      "x": 407.0,
+      "y": 61.0,
+      "scale": 0.98,
+      "score": 0.975
+    },
+    "course": {
+      "x": 413.0,
+      "y": 215.0,
+      "scale": 0.98,
+      "score": 0.921
+    }
+  },
+  {
+    "time": 7.0,
+    "browserHeight": 31,
+    "header": {
+      "x": 394.0,
+      "y": 51.0,
+      "scale": 0.98,
+      "score": 0.976
+    },
+    "course": {
+      "x": 401.0,
+      "y": 206.0,
+      "scale": 0.98,
+      "score": 0.943
+    }
+  },
+  {
+    "time": 7.25,
+    "browserHeight": 30,
+    "header": {
+      "x": 399.0,
+      "y": 51.0,
+      "scale": 0.98,
+      "score": 0.968
+    },
+    "course": {
+      "x": 405.0,
+      "y": 206.0,
+      "scale": 0.98,
+      "score": 0.913
+    }
+  },
+  {
+    "time": 7.5,
+    "browserHeight": 30,
+    "header": {
+      "x": 400.0,
+      "y": 50.0,
+      "scale": 0.98,
+      "score": 0.973
+    },
+    "course": {
+      "x": 406.0,
+      "y": 206.0,
+      "scale": 0.98,
+      "score": 0.931
+    }
+  },
+  {
+    "time": 7.75,
+    "browserHeight": 45,
+    "header": {
+      "x": 397.0,
+      "y": 65.0,
+      "scale": 0.98,
+      "score": 0.982
+    },
+    "course": {
+      "x": 404.0,
+      "y": 217.0,
+      "scale": 0.98,
+      "score": 0.858
+    }
+  },
+  {
+    "time": 8.0,
+    "browserHeight": 29,
+    "header": {
+      "x": 393.0,
+      "y": 51.0,
+      "scale": 0.98,
+      "score": 0.989
+    },
+    "course": {
+      "x": 402.0,
+      "y": 206.0,
+      "scale": 0.98,
+      "score": 0.958
+    }
+  },
+  {
+    "time": 8.25,
+    "browserHeight": 28,
+    "header": {
+      "x": 390.0,
+      "y": 49.0,
+      "scale": 0.98,
+      "score": 0.979
+    },
+    "course": {
+      "x": 400.0,
+      "y": 204.0,
+      "scale": 0.98,
+      "score": 0.968
+    }
+  },
+  {
+    "time": 8.5,
+    "browserHeight": 32,
+    "header": {
+      "x": 386.0,
+      "y": 54.0,
+      "scale": 0.98,
+      "score": 0.988
+    },
+    "course": {
+      "x": 396.0,
+      "y": 208.0,
+      "scale": 0.98,
+      "score": 0.973
+    }
+  },
+  {
+    "time": 8.75,
+    "browserHeight": 27,
+    "header": {
+      "x": 386.0,
+      "y": 49.0,
+      "scale": 0.98,
+      "score": 0.974
+    },
+    "course": {
+      "x": 396.0,
+      "y": 204.0,
+      "scale": 0.98,
+      "score": 0.977
+    }
+  },
+  {
+    "time": 9.0,
+    "browserHeight": 31,
+    "header": {
+      "x": 387.0,
+      "y": 53.0,
+      "scale": 0.98,
+      "score": 0.986
+    },
+    "course": {
+      "x": 397.0,
+      "y": 206.0,
+      "scale": 0.98,
+      "score": 0.981
+    }
+  },
+  {
+    "time": 9.25,
+    "browserHeight": 27,
+    "header": {
+      "x": 388.0,
+      "y": 49.0,
+      "scale": 0.98,
+      "score": 0.979
+    },
+    "course": {
+      "x": 398.0,
+      "y": 204.0,
+      "scale": 0.98,
+      "score": 0.974
+    }
+  },
+  {
+    "time": 9.5,
+    "browserHeight": 22,
+    "header": {
+      "x": 388.0,
+      "y": 44.0,
+      "scale": 0.98,
+      "score": 0.98
+    },
+    "course": {
+      "x": 398.0,
+      "y": 200.0,
+      "scale": 0.98,
+      "score": 0.953
+    }
+  },
+  {
+    "time": 9.75,
+    "browserHeight": 19,
+    "header": {
+      "x": 387.0,
+      "y": 42.0,
+      "scale": 0.98,
+      "score": 0.975
+    },
+    "course": {
+      "x": 397.0,
+      "y": 199.0,
+      "scale": 0.98,
+      "score": 0.946
+    }
+  },
+  {
+    "time": 10.0,
+    "browserHeight": 27,
+    "header": {
+      "x": 387.0,
+      "y": 49.0,
+      "scale": 0.98,
+      "score": 0.982
+    },
+    "course": {
+      "x": 397.0,
+      "y": 204.0,
+      "scale": 0.98,
+      "score": 0.964
+    }
+  },
+  {
+    "time": 10.25,
+    "browserHeight": 28,
+    "header": {
+      "x": 387.0,
+      "y": 50.0,
+      "scale": 0.98,
+      "score": 0.984
+    },
+    "course": {
+      "x": 397.0,
+      "y": 205.0,
+      "scale": 0.98,
+      "score": 0.954
+    }
+  },
+  {
+    "time": 10.5,
+    "browserHeight": 18,
+    "header": {
+      "x": 383.0,
+      "y": 41.0,
+      "scale": 0.98,
+      "score": 0.969
+    },
+    "course": {
+      "x": 394.0,
+      "y": 198.0,
+      "scale": 0.98,
+      "score": 0.964
+    }
+  },
+  {
+    "time": 10.75,
+    "browserHeight": 18,
+    "header": {
+      "x": 385.0,
+      "y": 40.0,
+      "scale": 0.98,
+      "score": 0.971
+    },
+    "course": {
+      "x": 396.0,
+      "y": 197.0,
+      "scale": 0.98,
+      "score": 0.96
+    }
+  },
+  {
+    "time": 11.0,
+    "browserHeight": 42,
+    "header": {
+      "x": 395.0,
+      "y": 63.0,
+      "scale": 0.98,
+      "score": 0.988
+    },
+    "course": {
+      "x": 404.0,
+      "y": 216.0,
+      "scale": 0.98,
+      "score": 0.988
+    }
+  },
+  {
+    "time": 11.25,
+    "browserHeight": 84,
+    "header": {
+      "x": 396.0,
+      "y": 102.0,
+      "scale": 0.98,
+      "score": 0.976
+    },
+    "course": {
+      "x": 405.0,
+      "y": 249.0,
+      "scale": 0.98,
+      "score": 0.968
+    }
+  },
+  {
+    "time": 11.5,
+    "browserHeight": 58,
+    "header": {
+      "x": 376.0,
+      "y": 78.0,
+      "scale": 0.98,
+      "score": 0.986
+    },
+    "course": {
+      "x": 386.0,
+      "y": 193.0,
+      "scale": 0.88,
+      "score": 0.888
+    }
+  },
+  {
+    "time": 11.75,
+    "browserHeight": 48,
+    "header": {
+      "x": 371.0,
+      "y": 69.0,
+      "scale": 0.98,
+      "score": 0.984
+    },
+    "course": {
+      "x": 382.0,
+      "y": 185.0,
+      "scale": 0.88,
+      "score": 0.882
+    }
+  },
+  {
+    "time": 12.0,
+    "browserHeight": 53,
+    "header": {
+      "x": 373.0,
+      "y": 73.0,
+      "scale": 0.98,
+      "score": 0.986
+    },
+    "course": {
+      "x": 385.0,
+      "y": 139.0,
+      "scale": 0.98,
+      "score": 0.854
+    }
+  },
+  {
+    "time": 12.25,
+    "browserHeight": 56,
+    "header": {
+      "x": 366.0,
+      "y": 77.0,
+      "scale": 0.98,
+      "score": 0.995
+    },
+    "course": {
+      "x": 378.0,
+      "y": 229.0,
+      "scale": 0.98,
+      "score": 0.973
+    }
+  },
+  {
+    "time": 12.5,
+    "browserHeight": 52,
+    "header": {
+      "x": 363.0,
+      "y": 73.0,
+      "scale": 0.98,
+      "score": 0.976
+    },
+    "course": {
+      "x": 376.0,
+      "y": 225.0,
+      "scale": 0.98,
+      "score": 0.971
+    }
+  },
+  {
+    "time": 12.75,
+    "browserHeight": 50,
+    "header": {
+      "x": 364.0,
+      "y": 72.0,
+      "scale": 0.98,
+      "score": 0.987
+    },
+    "course": {
+      "x": 377.0,
+      "y": 225.0,
+      "scale": 0.98,
+      "score": 0.974
+    }
+  },
+  {
+    "time": 13.0,
+    "browserHeight": 51,
+    "header": {
+      "x": 374.0,
+      "y": 72.0,
+      "scale": 0.98,
+      "score": 0.989
+    },
+    "course": {
+      "x": 386.0,
+      "y": 224.0,
+      "scale": 0.98,
+      "score": 0.98
+    }
+  },
+  {
+    "time": 13.25,
+    "browserHeight": 61,
+    "header": {
+      "x": 378.0,
+      "y": 82.0,
+      "scale": 0.98,
+      "score": 0.979
+    },
+    "course": {
+      "x": 388.0,
+      "y": 234.0,
+      "scale": 0.98,
+      "score": 0.977
+    }
+  },
+  {
+    "time": 13.5,
+    "browserHeight": 47,
+    "header": {
+      "x": 373.0,
+      "y": 68.0,
+      "scale": 1.08,
+      "score": 0.964
+    },
+    "course": {
+      "x": 387.0,
+      "y": 227.0,
+      "scale": 0.98,
+      "score": 0.941
+    }
+  },
+  {
+    "time": 13.75,
+    "browserHeight": 32,
+    "header": {
+      "x": 361.0,
+      "y": 54.0,
+      "scale": 1.08,
+      "score": 0.98
+    },
+    "course": {
+      "x": 372.0,
+      "y": 215.0,
+      "scale": 1.08,
+      "score": 0.95
+    }
+  },
+  {
+    "time": 14.0,
+    "browserHeight": 30,
+    "header": {
+      "x": 355.0,
+      "y": 52.0,
+      "scale": 1.08,
+      "score": 0.982
+    },
+    "course": {
+      "x": 368.0,
+      "y": 213.0,
+      "scale": 1.08,
+      "score": 0.966
+    }
+  },
+  {
+    "time": 14.25,
+    "browserHeight": 36,
+    "header": {
+      "x": 357.0,
+      "y": 58.0,
+      "scale": 1.08,
+      "score": 0.978
+    },
+    "course": {
+      "x": 370.0,
+      "y": 218.0,
+      "scale": 1.08,
+      "score": 0.962
+    }
+  },
+  {
+    "time": 14.5,
+    "browserHeight": 34,
+    "header": {
+      "x": 362.0,
+      "y": 56.0,
+      "scale": 1.08,
+      "score": 0.962
+    },
+    "course": {
+      "x": 374.0,
+      "y": 216.0,
+      "scale": 1.08,
+      "score": 0.965
+    }
+  },
+  {
+    "time": 14.75,
+    "browserHeight": 32,
+    "header": {
+      "x": 370.0,
+      "y": 54.0,
+      "scale": 1.08,
+      "score": 0.968
+    },
+    "course": {
+      "x": 381.0,
+      "y": 213.0,
+      "scale": 1.08,
+      "score": 0.895
+    }
+  },
+  {
+    "time": 15.0,
+    "browserHeight": 26,
+    "header": {
+      "x": 379.0,
+      "y": 48.0,
+      "scale": 1.08,
+      "score": 0.98
+    },
+    "course": {
+      "x": 394.0,
+      "y": 299.0,
+      "scale": 0.88,
+      "score": 0.893
+    }
+  },
+  {
+    "time": 15.25,
+    "browserHeight": 15,
+    "header": {
+      "x": 378.0,
+      "y": 38.0,
+      "scale": 1.08,
+      "score": 0.98
+    },
+    "course": {
+      "x": 387.0,
+      "y": 201.0,
+      "scale": 1.08,
+      "score": 0.905
+    }
+  },
+  {
+    "time": 15.5,
+    "browserHeight": 0,
+    "header": {
+      "x": 371.0,
+      "y": 19.0,
+      "scale": 1.08,
+      "score": 0.987
+    },
+    "course": {
+      "x": 382.0,
+      "y": 189.0,
+      "scale": 1.08,
+      "score": 0.903
+    }
+  },
+  {
+    "time": 15.75,
+    "browserHeight": 0,
+    "header": {
+      "x": 369.0,
+      "y": 28.0,
+      "scale": 1.08,
+      "score": 0.983
+    },
+    "course": {
+      "x": 379.0,
+      "y": 194.0,
+      "scale": 1.08,
+      "score": 0.894
+    }
+  },
+  {
+    "time": 16.0,
+    "browserHeight": 0,
+    "header": {
+      "x": 372.0,
+      "y": 29.0,
+      "scale": 1.08,
+      "score": 0.98
+    },
+    "course": {
+      "x": 383.0,
+      "y": 194.0,
+      "scale": 1.08,
+      "score": 0.975
+    }
+  },
+  {
+    "time": 16.25,
+    "browserHeight": 0,
+    "header": {
+      "x": 375.0,
+      "y": 31.0,
+      "scale": 1.08,
+      "score": 0.994
+    },
+    "course": {
+      "x": 386.0,
+      "y": 196.0,
+      "scale": 1.08,
+      "score": 0.979
+    }
+  },
+  {
+    "time": 16.5,
+    "browserHeight": 0,
+    "header": {
+      "x": 377.0,
+      "y": 25.0,
+      "scale": 1.08,
+      "score": 0.98
+    },
+    "course": {
+      "x": 389.0,
+      "y": 192.0,
+      "scale": 1.08,
+      "score": 0.977
+    }
+  },
+  {
+    "time": 16.75,
+    "browserHeight": 0,
+    "header": {
+      "x": 375.0,
+      "y": 22.0,
+      "scale": 1.08,
+      "score": 0.993
+    },
+    "course": {
+      "x": 387.0,
+      "y": 191.0,
+      "scale": 1.08,
+      "score": 0.926
+    }
+  },
+  {
+    "time": 17.0,
+    "browserHeight": 0,
+    "header": {
+      "x": 377.0,
+      "y": 24.0,
+      "scale": 1.08,
+      "score": 0.99
+    },
+    "course": {
+      "x": 388.0,
+      "y": 191.0,
+      "scale": 1.08,
+      "score": 0.986
+    }
+  },
+  {
+    "time": 17.25,
+    "browserHeight": 0,
+    "header": {
+      "x": 372.0,
+      "y": 15.0,
+      "scale": 1.08,
+      "score": 0.983
+    },
+    "course": {
+      "x": 384.0,
+      "y": 185.0,
+      "scale": 1.08,
+      "score": 0.985
+    }
+  },
+  {
+    "time": 17.5,
+    "browserHeight": 0,
+    "header": {
+      "x": 371.0,
+      "y": 21.0,
+      "scale": 1.08,
+      "score": 0.989
+    },
+    "course": {
+      "x": 382.0,
+      "y": 189.0,
+      "scale": 1.08,
+      "score": 0.986
+    }
+  },
+  {
+    "time": 17.75,
+    "browserHeight": 0,
+    "header": {
+      "x": 370.0,
+      "y": 16.0,
+      "scale": 1.08,
+      "score": 0.987
+    },
+    "course": {
+      "x": 382.0,
+      "y": 186.0,
+      "scale": 1.08,
+      "score": 0.99
+    }
+  },
+  {
+    "time": 18.0,
+    "browserHeight": 0,
+    "header": {
+      "x": 366.0,
+      "y": 18.0,
+      "scale": 1.08,
+      "score": 0.987
+    },
+    "course": {
+      "x": 379.0,
+      "y": 187.0,
+      "scale": 1.08,
+      "score": 0.979
+    }
+  },
+  {
+    "time": 18.25,
+    "browserHeight": 0,
+    "header": {
+      "x": 362.0,
+      "y": 22.0,
+      "scale": 1.08,
+      "score": 0.988
+    },
+    "course": {
+      "x": 374.0,
+      "y": 189.0,
+      "scale": 1.08,
+      "score": 0.975
+    }
+  },
+  {
+    "time": 18.5,
+    "browserHeight": 0,
+    "header": {
+      "x": 357.0,
+      "y": 20.0,
+      "scale": 1.08,
+      "score": 0.988
+    },
+    "course": {
+      "x": 369.0,
+      "y": 188.0,
+      "scale": 1.08,
+      "score": 0.983
+    }
+  },
+  {
+    "time": 18.75,
+    "browserHeight": 0,
+    "header": {
+      "x": 357.0,
+      "y": 26.0,
+      "scale": 1.08,
+      "score": 0.982
+    },
+    "course": {
+      "x": 368.0,
+      "y": 192.0,
+      "scale": 1.08,
+      "score": 0.985
+    }
+  },
+  {
+    "time": 19.0,
+    "browserHeight": 0,
+    "header": {
+      "x": 356.0,
+      "y": 28.0,
+      "scale": 1.08,
+      "score": 0.988
+    },
+    "course": {
+      "x": 368.0,
+      "y": 194.0,
+      "scale": 1.08,
+      "score": 0.987
+    }
+  },
+  {
+    "time": 19.25,
+    "browserHeight": 0,
+    "header": {
+      "x": 381.0,
+      "y": 7.0,
+      "scale": 1.08,
+      "score": 0.976
+    },
+    "course": {
+      "x": 391.0,
+      "y": 179.0,
+      "scale": 1.08,
+      "score": 0.985
+    }
+  },
+  {
+    "time": 19.5,
+    "browserHeight": 0,
+    "course": {
+      "x": 396.0,
+      "y": 170.0,
+      "scale": 1.08,
+      "score": 0.965
+    }
+  },
+  {
+    "time": 19.75,
+    "browserHeight": 0,
+    "course": {
+      "x": 397.0,
+      "y": 173.0,
+      "scale": 1.08,
+      "score": 0.953
+    }
+  },
+  {
+    "time": 20.0,
+    "browserHeight": 0,
+    "course": {
+      "x": 392.0,
+      "y": 168.0,
+      "scale": 1.08,
+      "score": 0.954
+    }
+  },
+  {
+    "time": 20.25,
+    "browserHeight": 0,
+    "course": {
+      "x": 391.0,
+      "y": 168.0,
+      "scale": 1.08,
+      "score": 0.963
+    }
+  },
+  {
+    "time": 20.5,
+    "browserHeight": 0,
+    "course": {
+      "x": 393.0,
+      "y": 165.0,
+      "scale": 1.08,
+      "score": 0.977
+    }
+  },
+  {
+    "time": 20.75,
+    "browserHeight": 0,
+    "course": {
+      "x": 390.0,
+      "y": 164.0,
+      "scale": 1.08,
+      "score": 0.973
+    }
+  },
+  {
+    "time": 21.0,
+    "browserHeight": 0,
+    "course": {
+      "x": 393.0,
+      "y": 155.0,
+      "scale": 1.08,
+      "score": 0.953
+    }
+  },
+  {
+    "time": 21.25,
+    "browserHeight": 0,
+    "course": {
+      "x": 394.0,
+      "y": 151.0,
+      "scale": 1.08,
+      "score": 0.944
+    }
+  },
+  {
+    "time": 21.5,
+    "browserHeight": 0,
+    "course": {
+      "x": 393.0,
+      "y": 158.0,
+      "scale": 1.08,
+      "score": 0.957
+    }
+  },
+  {
+    "time": 21.75,
+    "browserHeight": 0,
+    "course": {
+      "x": 391.0,
+      "y": 159.0,
+      "scale": 1.08,
+      "score": 0.962
+    }
+  },
+  {
+    "time": 22.0,
+    "browserHeight": 0,
+    "course": {
+      "x": 388.0,
+      "y": 160.0,
+      "scale": 1.08,
+      "score": 0.976
+    }
+  },
+  {
+    "time": 22.25,
+    "browserHeight": 0,
+    "course": {
+      "x": 390.0,
+      "y": 167.0,
+      "scale": 1.08,
+      "score": 0.975
+    }
+  },
+  {
+    "time": 22.5,
+    "browserHeight": 0,
+    "header": {
+      "x": 375.0,
+      "y": 1.0,
+      "scale": 1.08,
+      "score": 0.981
+    },
+    "course": {
+      "x": 387.0,
+      "y": 170.0,
+      "scale": 1.08,
+      "score": 0.98
+    }
+  },
+  {
+    "time": 22.75,
+    "browserHeight": 92,
+    "header": {
+      "x": 367.0,
+      "y": 113.0,
+      "scale": 1.18,
+      "score": 0.961
+    },
+    "course": {
+      "x": 382.0,
+      "y": 281.0,
+      "scale": 1.08,
+      "score": 0.895
+    }
+  },
+  {
+    "time": 23.0,
+    "browserHeight": 76,
+    "header": {
+      "x": 366.0,
+      "y": 98.0,
+      "scale": 1.18,
+      "score": 0.962
+    },
+    "course": {
+      "x": 382.0,
+      "y": 267.0,
+      "scale": 1.08,
+      "score": 0.894
+    }
+  },
+  {
+    "time": 23.25,
+    "browserHeight": 43,
+    "header": {
+      "x": 355.0,
+      "y": 69.0,
+      "scale": 1.18,
+      "score": 0.988
+    },
+    "course": {
+      "x": 375.0,
+      "y": 244.0,
+      "scale": 1.08,
+      "score": 0.915
+    }
+  },
+  {
+    "time": 23.5,
+    "browserHeight": 21,
+    "header": {
+      "x": 339.0,
+      "y": 50.0,
+      "scale": 1.18,
+      "score": 0.983
+    },
+    "course": {
+      "x": 360.0,
+      "y": 228.0,
+      "scale": 1.18,
+      "score": 0.92
+    }
+  },
+  {
+    "time": 23.75,
+    "browserHeight": 41,
+    "header": {
+      "x": 333.0,
+      "y": 70.0,
+      "scale": 1.18,
+      "score": 0.965
+    },
+    "course": {
+      "x": 360.0,
+      "y": 241.0,
+      "scale": 1.08,
+      "score": 0.931
+    }
+  },
+  {
+    "time": 24.0,
+    "browserHeight": 32,
+    "header": {
+      "x": 318.0,
+      "y": 63.0,
+      "scale": 1.18,
+      "score": 0.962
+    }
+  },
+  {
+    "time": 24.25,
+    "browserHeight": 24,
+    "header": {
+      "x": 319.0,
+      "y": 55.0,
+      "scale": 1.18,
+      "score": 0.951
+    }
+  },
+  {
+    "time": 24.5,
+    "browserHeight": 35,
+    "header": {
+      "x": 333.0,
+      "y": 63.0,
+      "scale": 1.18,
+      "score": 0.964
+    },
+    "course": {
+      "x": 358.0,
+      "y": 235.0,
+      "scale": 1.08,
+      "score": 0.927
+    }
+  },
+  {
+    "time": 24.75,
+    "browserHeight": 36,
+    "header": {
+      "x": 328.0,
+      "y": 64.0,
+      "scale": 1.18,
+      "score": 0.968
+    },
+    "course": {
+      "x": 353.0,
+      "y": 236.0,
+      "scale": 1.08,
+      "score": 0.937
+    }
+  },
+  {
+    "time": 25.0,
+    "browserHeight": 37,
+    "header": {
+      "x": 330.0,
+      "y": 65.0,
+      "scale": 1.18,
+      "score": 0.966
+    },
+    "course": {
+      "x": 355.0,
+      "y": 236.0,
+      "scale": 1.08,
+      "score": 0.954
+    }
+  },
+  {
+    "time": 25.25,
+    "browserHeight": 43,
+    "header": {
+      "x": 338.0,
+      "y": 71.0,
+      "scale": 1.08,
+      "score": 0.966
+    },
+    "course": {
+      "x": 358.0,
+      "y": 239.0,
+      "scale": 1.08,
+      "score": 0.951
+    }
+  },
+  {
+    "time": 25.5,
+    "browserHeight": 66,
+    "header": {
+      "x": 370.0,
+      "y": 88.0,
+      "scale": 1.08,
+      "score": 0.96
+    },
+    "course": {
+      "x": 381.0,
+      "y": 252.0,
+      "scale": 1.08,
+      "score": 0.923
+    }
+  },
+  {
+    "time": 25.75,
+    "browserHeight": 75,
+    "header": {
+      "x": 357.0,
+      "y": 93.0,
+      "scale": 1.08,
+      "score": 0.961
+    },
+    "course": {
+      "x": 369.0,
+      "y": 254.0,
+      "scale": 1.08,
+      "score": 0.869
+    }
+  },
+  {
+    "time": 26.0,
+    "browserHeight": 61,
+    "header": {
+      "x": 356.0,
+      "y": 83.0,
+      "scale": 1.08,
+      "score": 0.979
+    },
+    "course": {
+      "x": 370.0,
+      "y": 248.0,
+      "scale": 1.08,
+      "score": 0.926
+    }
+  },
+  {
+    "time": 26.25,
+    "browserHeight": 53,
+    "header": {
+      "x": 358.0,
+      "y": 78.0,
+      "scale": 1.08,
+      "score": 0.958
+    },
+    "course": {
+      "x": 372.0,
+      "y": 245.0,
+      "scale": 1.08,
+      "score": 0.928
+    }
+  },
+  {
+    "time": 26.5,
+    "browserHeight": 51,
+    "header": {
+      "x": 350.0,
+      "y": 74.0,
+      "scale": 1.18,
+      "score": 0.965
+    },
+    "course": {
+      "x": 368.0,
+      "y": 243.0,
+      "scale": 1.08,
+      "score": 0.912
+    }
+  },
+  {
+    "time": 26.75,
+    "browserHeight": 46,
+    "header": {
+      "x": 345.0,
+      "y": 70.0,
+      "scale": 1.18,
+      "score": 0.967
+    },
+    "course": {
+      "x": 365.0,
+      "y": 240.0,
+      "scale": 1.08,
+      "score": 0.923
+    }
+  },
+  {
+    "time": 27.0,
+    "browserHeight": 47
+  },
+  {
+    "time": 27.25,
+    "browserHeight": 43
+  },
+  {
+    "time": 27.5,
+    "browserHeight": 26
+  },
+  {
+    "time": 27.75,
+    "browserHeight": 36
+  },
+  {
+    "time": 28.0,
+    "browserHeight": 38
+  },
+  {
+    "time": 28.25,
+    "browserHeight": 43
+  },
+  {
+    "time": 28.5,
+    "browserHeight": 40
+  },
+  {
+    "time": 28.75,
+    "browserHeight": 31
+  },
+  {
+    "time": 29.0,
+    "browserHeight": 43
+  },
+  {
+    "time": 29.25,
+    "browserHeight": 38
+  },
+  {
+    "time": 29.5,
+    "browserHeight": 27
+  },
+  {
+    "time": 29.75,
+    "browserHeight": 26
+  },
+  {
+    "time": 30.0,
+    "browserHeight": 20
+  },
+  {
+    "time": 30.25,
+    "browserHeight": 20
+  },
+  {
+    "time": 30.5,
+    "browserHeight": 24
+  },
+  {
+    "time": 30.75,
+    "browserHeight": 0
+  },
+  {
+    "time": 31.0,
+    "browserHeight": 0
+  },
+  {
+    "time": 31.25,
+    "browserHeight": 0
+  },
+  {
+    "time": 31.5,
+    "browserHeight": 18
+  },
+  {
+    "time": 31.75,
+    "browserHeight": 0
+  },
+  {
+    "time": 32.0,
+    "browserHeight": 0
+  },
+  {
+    "time": 32.25,
+    "browserHeight": 0
+  },
+  {
+    "time": 32.5,
+    "browserHeight": 0
+  },
+  {
+    "time": 32.75,
+    "browserHeight": 0
+  },
+  {
+    "time": 33.0,
+    "browserHeight": 0
+  },
+  {
+    "time": 33.25,
+    "browserHeight": 0
+  },
+  {
+    "time": 33.5,
+    "browserHeight": 0
+  },
+  {
+    "time": 33.75,
+    "browserHeight": 69
+  },
+  {
+    "time": 34.0,
+    "browserHeight": 88
+  },
+  {
+    "time": 34.25,
+    "browserHeight": 92
+  },
+  {
+    "time": 34.5,
+    "browserHeight": 88
+  },
+  {
+    "time": 34.75,
+    "browserHeight": 76
+  },
+  {
+    "time": 35.0,
+    "browserHeight": 89
+  },
+  {
+    "time": 35.25,
+    "browserHeight": 95
+  },
+  {
+    "time": 35.5,
+    "browserHeight": 97
+  },
+  {
+    "time": 35.75,
+    "browserHeight": 93
+  },
+  {
+    "time": 36.0,
+    "browserHeight": 76
+  },
+  {
+    "time": 36.25,
+    "browserHeight": 75
+  },
+  {
+    "time": 36.5,
+    "browserHeight": 66
+  },
+  {
+    "time": 36.75,
+    "browserHeight": 63
+  },
+  {
+    "time": 37.0,
+    "browserHeight": 63
+  },
+  {
+    "time": 37.25,
+    "browserHeight": 61
+  },
+  {
+    "time": 37.5,
+    "browserHeight": 59
+  },
+  {
+    "time": 37.75,
+    "browserHeight": 67
+  },
+  {
+    "time": 38.0,
+    "browserHeight": 67
+  },
+  {
+    "time": 38.25,
+    "browserHeight": 67
+  },
+  {
+    "time": 38.5,
+    "browserHeight": 66
+  },
+  {
+    "time": 38.75,
+    "browserHeight": 62
+  },
+  {
+    "time": 39.0,
+    "browserHeight": 0
+  },
+  {
+    "time": 39.25,
+    "browserHeight": 0
+  },
+  {
+    "time": 39.5,
+    "browserHeight": 0
+  },
+  {
+    "time": 39.75,
+    "browserHeight": 0
+  },
+  {
+    "time": 40.0,
+    "browserHeight": 0
+  },
+  {
+    "time": 40.25,
+    "browserHeight": 0
+  },
+  {
+    "time": 40.5,
+    "browserHeight": 0
+  },
+  {
+    "time": 40.75,
+    "browserHeight": 0
+  },
+  {
+    "time": 41.0,
+    "browserHeight": 0
+  },
+  {
+    "time": 41.25,
+    "browserHeight": 0
+  },
+  {
+    "time": 41.5,
+    "browserHeight": 0
+  },
+  {
+    "time": 41.75,
+    "browserHeight": 0
+  },
+  {
+    "time": 42.0,
+    "browserHeight": 0
+  },
+  {
+    "time": 42.25,
+    "browserHeight": 0
+  },
+  {
+    "time": 42.5,
+    "browserHeight": 0
+  },
+  {
+    "time": 42.75,
+    "browserHeight": 0
+  },
+  {
+    "time": 43.0,
+    "browserHeight": 0
+  },
+  {
+    "time": 43.25,
+    "browserHeight": 0
+  },
+  {
+    "time": 43.5,
+    "browserHeight": 0
+  },
+  {
+    "time": 43.75,
+    "browserHeight": 0
+  },
+  {
+    "time": 44.0,
+    "browserHeight": 0
+  },
+  {
+    "time": 44.25,
+    "browserHeight": 0
+  },
+  {
+    "time": 44.5,
+    "browserHeight": 0
+  },
+  {
+    "time": 44.75,
+    "browserHeight": 0
+  },
+  {
+    "time": 45.0,
+    "browserHeight": 0
+  },
+  {
+    "time": 45.25,
+    "browserHeight": 0
+  },
+  {
+    "time": 45.5,
+    "browserHeight": 0
+  },
+  {
+    "time": 45.75,
+    "browserHeight": 0
+  },
+  {
+    "time": 46.0,
+    "browserHeight": 0
+  },
+  {
+    "time": 46.25,
+    "browserHeight": 0
+  },
+  {
+    "time": 46.5,
+    "browserHeight": 0
+  },
+  {
+    "time": 46.75,
+    "browserHeight": 0
+  },
+  {
+    "time": 47.0,
+    "browserHeight": 0
+  },
+  {
+    "time": 47.25,
+    "browserHeight": 0
+  },
+  {
+    "time": 47.5,
+    "browserHeight": 0
+  },
+  {
+    "time": 47.75,
+    "browserHeight": 0
+  },
+  {
+    "time": 48.0,
+    "browserHeight": 15
+  },
+  {
+    "time": 48.25,
+    "browserHeight": 17
+  },
+  {
+    "time": 48.5,
+    "browserHeight": 0
+  },
+  {
+    "time": 48.75,
+    "browserHeight": 0
+  },
+  {
+    "time": 49.0,
+    "browserHeight": 0
+  },
+  {
+    "time": 49.25,
+    "browserHeight": 0
+  },
+  {
+    "time": 49.5,
+    "browserHeight": 0
+  },
+  {
+    "time": 49.75,
+    "browserHeight": 70
+  },
+  {
+    "time": 50.0,
+    "browserHeight": 63
+  },
+  {
+    "time": 50.25,
+    "browserHeight": 29
+  },
+  {
+    "time": 50.5,
+    "browserHeight": 0
+  },
+  {
+    "time": 50.75,
+    "browserHeight": 0
+  },
+  {
+    "time": 51.0,
+    "browserHeight": 0
+  },
+  {
+    "time": 51.25,
+    "browserHeight": 0
+  },
+  {
+    "time": 51.5,
+    "browserHeight": 0
+  },
+  {
+    "time": 51.75,
+    "browserHeight": 0
+  },
+  {
+    "time": 52.0,
+    "browserHeight": 13
+  },
+  {
+    "time": 52.25,
+    "browserHeight": 23
+  },
+  {
+    "time": 52.5,
+    "browserHeight": 39
+  },
+  {
+    "time": 52.75,
+    "browserHeight": 60
+  },
+  {
+    "time": 53.0,
+    "browserHeight": 86
+  },
+  {
+    "time": 53.25,
+    "browserHeight": 91
+  },
+  {
+    "time": 53.5,
+    "browserHeight": 91
+  },
+  {
+    "time": 53.75,
+    "browserHeight": 87
+  },
+  {
+    "time": 54.0,
+    "browserHeight": 87
+  },
+  {
+    "time": 54.25,
+    "browserHeight": 91
+  },
+  {
+    "time": 54.5,
+    "browserHeight": 82
+  },
+  {
+    "time": 54.75,
+    "browserHeight": 0
+  },
+  {
+    "time": 55.0,
+    "browserHeight": 33
+  },
+  {
+    "time": 55.25,
+    "browserHeight": 50
+  },
+  {
+    "time": 55.5,
+    "browserHeight": 60
+  },
+  {
+    "time": 55.75,
+    "browserHeight": 50
+  },
+  {
+    "time": 56.0,
+    "browserHeight": 55
+  },
+  {
+    "time": 56.25,
+    "browserHeight": 54
+  },
+  {
+    "time": 56.5,
+    "browserHeight": 58
+  },
+  {
+    "time": 56.75,
+    "browserHeight": 60
+  },
+  {
+    "time": 57.0,
+    "browserHeight": 53
+  },
+  {
+    "time": 57.25,
+    "browserHeight": 42
+  },
+  {
+    "time": 57.5,
+    "browserHeight": 40
+  },
+  {
+    "time": 57.75,
+    "browserHeight": 31
+  },
+  {
+    "time": 58.0,
+    "browserHeight": 20
+  },
+  {
+    "time": 58.25,
+    "browserHeight": 0
+  },
+  {
+    "time": 58.5,
+    "browserHeight": 0
+  },
+  {
+    "time": 58.75,
+    "browserHeight": 0
+  },
+  {
+    "time": 59.0,
+    "browserHeight": 0
+  },
+  {
+    "time": 59.25,
+    "browserHeight": 0
+  },
+  {
+    "time": 59.5,
+    "browserHeight": 0
+  },
+  {
+    "time": 59.75,
+    "browserHeight": 0
+  },
+  {
+    "time": 60.0,
+    "browserHeight": 0
+  },
+  {
+    "time": 60.25,
+    "browserHeight": 0
+  },
+  {
+    "time": 60.5,
+    "browserHeight": 0
+  },
+  {
+    "time": 60.75,
+    "browserHeight": 0
+  },
+  {
+    "time": 61.0,
+    "browserHeight": 13
+  },
+  {
+    "time": 61.25,
+    "browserHeight": 27
+  },
+  {
+    "time": 61.5,
+    "browserHeight": 17
+  },
+  {
+    "time": 61.75,
+    "browserHeight": 13
+  },
+  {
+    "time": 62.0,
+    "browserHeight": 11
+  },
+  {
+    "time": 62.25,
+    "browserHeight": 12
+  },
+  {
+    "time": 62.5,
+    "browserHeight": 0
+  },
+  {
+    "time": 62.75,
+    "browserHeight": 0
+  },
+  {
+    "time": 63.0,
+    "browserHeight": 11
+  },
+  {
+    "time": 63.25,
+    "browserHeight": 0
+  },
+  {
+    "time": 63.5,
+    "browserHeight": 0
+  },
+  {
+    "time": 63.75,
+    "browserHeight": 0
+  },
+  {
+    "time": 64.0,
+    "browserHeight": 0
+  }
+]
