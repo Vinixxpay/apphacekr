@@ -1,0 +1,725 @@
+[
+  {
+    "start": 0.0,
+    "end": 4.52,
+    "text": " Se você nunca pegou a milhar na cabeça, faça isso.",
+    "words": [
+      {
+        "start": 0.0,
+        "end": 0.28,
+        "text": " Se"
+      },
+      {
+        "start": 0.28,
+        "end": 0.6,
+        "text": " você"
+      },
+      {
+        "start": 0.6,
+        "end": 0.96,
+        "text": " nunca"
+      },
+      {
+        "start": 0.96,
+        "end": 1.5,
+        "text": " pegou"
+      },
+      {
+        "start": 1.5,
+        "end": 1.64,
+        "text": " a"
+      },
+      {
+        "start": 1.64,
+        "end": 2.0,
+        "text": " milhar"
+      },
+      {
+        "start": 2.0,
+        "end": 2.2,
+        "text": " na"
+      },
+      {
+        "start": 2.2,
+        "end": 2.66,
+        "text": " cabeça,"
+      },
+      {
+        "start": 3.12,
+        "end": 3.98,
+        "text": " faça"
+      },
+      {
+        "start": 3.98,
+        "end": 4.52,
+        "text": " isso."
+      }
+    ]
+  },
+  {
+    "start": 5.14,
+    "end": 6.5,
+    "text": " Você joga no bicho, né?",
+    "words": [
+      {
+        "start": 5.14,
+        "end": 5.38,
+        "text": " Você"
+      },
+      {
+        "start": 5.38,
+        "end": 5.76,
+        "text": " joga"
+      },
+      {
+        "start": 5.76,
+        "end": 5.9,
+        "text": " no"
+      },
+      {
+        "start": 5.9,
+        "end": 6.3,
+        "text": " bicho,"
+      },
+      {
+        "start": 6.38,
+        "end": 6.5,
+        "text": " né?"
+      }
+    ]
+  },
+  {
+    "start": 7.34,
+    "end": 9.32,
+    "text": " Você nunca pegou a milhar na cabeça, né?",
+    "words": [
+      {
+        "start": 7.34,
+        "end": 7.52,
+        "text": " Você"
+      },
+      {
+        "start": 7.52,
+        "end": 7.72,
+        "text": " nunca"
+      },
+      {
+        "start": 7.72,
+        "end": 8.12,
+        "text": " pegou"
+      },
+      {
+        "start": 8.12,
+        "end": 8.22,
+        "text": " a"
+      },
+      {
+        "start": 8.22,
+        "end": 8.48,
+        "text": " milhar"
+      },
+      {
+        "start": 8.48,
+        "end": 8.64,
+        "text": " na"
+      },
+      {
+        "start": 8.64,
+        "end": 9.12,
+        "text": " cabeça,"
+      },
+      {
+        "start": 9.12,
+        "end": 9.32,
+        "text": " né?"
+      }
+    ]
+  },
+  {
+    "start": 9.8,
+    "end": 12.26,
+    "text": " Ou até pegou a uns oito anos atrás, né?",
+    "words": [
+      {
+        "start": 9.8,
+        "end": 9.92,
+        "text": " Ou"
+      },
+      {
+        "start": 9.92,
+        "end": 10.18,
+        "text": " até"
+      },
+      {
+        "start": 10.18,
+        "end": 10.6,
+        "text": " pegou"
+      },
+      {
+        "start": 10.6,
+        "end": 10.76,
+        "text": " a"
+      },
+      {
+        "start": 10.76,
+        "end": 10.94,
+        "text": " uns"
+      },
+      {
+        "start": 10.94,
+        "end": 11.24,
+        "text": " oito"
+      },
+      {
+        "start": 11.24,
+        "end": 11.52,
+        "text": " anos"
+      },
+      {
+        "start": 11.52,
+        "end": 11.94,
+        "text": " atrás,"
+      },
+      {
+        "start": 12.12,
+        "end": 12.26,
+        "text": " né?"
+      }
+    ]
+  },
+  {
+    "start": 12.8,
+    "end": 16.48,
+    "text": " Você só perde dinheiro e fala que o jogo não funciona.",
+    "words": [
+      {
+        "start": 12.8,
+        "end": 12.96,
+        "text": " Você"
+      },
+      {
+        "start": 12.96,
+        "end": 13.16,
+        "text": " só"
+      },
+      {
+        "start": 13.16,
+        "end": 13.52,
+        "text": " perde"
+      },
+      {
+        "start": 13.52,
+        "end": 14.18,
+        "text": " dinheiro"
+      },
+      {
+        "start": 14.18,
+        "end": 14.82,
+        "text": " e"
+      },
+      {
+        "start": 14.82,
+        "end": 15.08,
+        "text": " fala"
+      },
+      {
+        "start": 15.08,
+        "end": 15.26,
+        "text": " que"
+      },
+      {
+        "start": 15.26,
+        "end": 15.36,
+        "text": " o"
+      },
+      {
+        "start": 15.36,
+        "end": 15.58,
+        "text": " jogo"
+      },
+      {
+        "start": 15.58,
+        "end": 15.76,
+        "text": " não"
+      },
+      {
+        "start": 15.76,
+        "end": 16.48,
+        "text": " funciona."
+      }
+    ]
+  },
+  {
+    "start": 16.98,
+    "end": 18.66,
+    "text": " Ou que depende de sorte, né?",
+    "words": [
+      {
+        "start": 16.98,
+        "end": 17.18,
+        "text": " Ou"
+      },
+      {
+        "start": 17.18,
+        "end": 17.32,
+        "text": " que"
+      },
+      {
+        "start": 17.32,
+        "end": 17.7,
+        "text": " depende"
+      },
+      {
+        "start": 17.7,
+        "end": 17.92,
+        "text": " de"
+      },
+      {
+        "start": 17.92,
+        "end": 18.34,
+        "text": " sorte,"
+      },
+      {
+        "start": 18.56,
+        "end": 18.66,
+        "text": " né?"
+      }
+    ]
+  },
+  {
+    "start": 19.08,
+    "end": 21.82,
+    "text": " Se você se identificou com tudo o que eu falei, parabéns.",
+    "words": [
+      {
+        "start": 19.08,
+        "end": 19.18,
+        "text": " Se"
+      },
+      {
+        "start": 19.18,
+        "end": 19.4,
+        "text": " você"
+      },
+      {
+        "start": 19.4,
+        "end": 19.56,
+        "text": " se"
+      },
+      {
+        "start": 19.56,
+        "end": 20.12,
+        "text": " identificou"
+      },
+      {
+        "start": 20.12,
+        "end": 20.28,
+        "text": " com"
+      },
+      {
+        "start": 20.28,
+        "end": 20.46,
+        "text": " tudo"
+      },
+      {
+        "start": 20.46,
+        "end": 20.62,
+        "text": " o"
+      },
+      {
+        "start": 20.62,
+        "end": 20.66,
+        "text": " que"
+      },
+      {
+        "start": 20.66,
+        "end": 20.76,
+        "text": " eu"
+      },
+      {
+        "start": 20.76,
+        "end": 20.98,
+        "text": " falei,"
+      },
+      {
+        "start": 21.28,
+        "end": 21.82,
+        "text": " parabéns."
+      }
+    ]
+  },
+  {
+    "start": 22.14,
+    "end": 25.18,
+    "text": " Você recebeu a oportunidade de mudar a sua situação hoje.",
+    "words": [
+      {
+        "start": 22.14,
+        "end": 22.36,
+        "text": " Você"
+      },
+      {
+        "start": 22.36,
+        "end": 22.82,
+        "text": " recebeu"
+      },
+      {
+        "start": 22.82,
+        "end": 22.9,
+        "text": " a"
+      },
+      {
+        "start": 22.9,
+        "end": 23.5,
+        "text": " oportunidade"
+      },
+      {
+        "start": 23.5,
+        "end": 23.72,
+        "text": " de"
+      },
+      {
+        "start": 23.72,
+        "end": 23.98,
+        "text": " mudar"
+      },
+      {
+        "start": 23.98,
+        "end": 24.18,
+        "text": " a"
+      },
+      {
+        "start": 24.18,
+        "end": 24.3,
+        "text": " sua"
+      },
+      {
+        "start": 24.3,
+        "end": 24.78,
+        "text": " situação"
+      },
+      {
+        "start": 24.78,
+        "end": 25.18,
+        "text": " hoje."
+      }
+    ]
+  },
+  {
+    "start": 25.66,
+    "end": 28.46,
+    "text": " Presta atenção, esse é o gerador de milhares.",
+    "words": [
+      {
+        "start": 25.66,
+        "end": 25.92,
+        "text": " Presta"
+      },
+      {
+        "start": 25.92,
+        "end": 26.3,
+        "text": " atenção,"
+      },
+      {
+        "start": 26.82,
+        "end": 27.02,
+        "text": " esse"
+      },
+      {
+        "start": 27.02,
+        "end": 27.12,
+        "text": " é"
+      },
+      {
+        "start": 27.12,
+        "end": 27.2,
+        "text": " o"
+      },
+      {
+        "start": 27.2,
+        "end": 27.58,
+        "text": " gerador"
+      },
+      {
+        "start": 27.58,
+        "end": 27.8,
+        "text": " de"
+      },
+      {
+        "start": 27.8,
+        "end": 28.46,
+        "text": " milhares."
+      }
+    ]
+  },
+  {
+    "start": 28.46,
+    "end": 32.96,
+    "text": " Uma ferramenta do bicho que gera milhar e usando a soma das loterias.",
+    "words": [
+      {
+        "start": 28.46,
+        "end": 29.06,
+        "text": " Uma"
+      },
+      {
+        "start": 29.06,
+        "end": 29.58,
+        "text": " ferramenta"
+      },
+      {
+        "start": 29.58,
+        "end": 29.72,
+        "text": " do"
+      },
+      {
+        "start": 29.72,
+        "end": 30.12,
+        "text": " bicho"
+      },
+      {
+        "start": 30.12,
+        "end": 30.28,
+        "text": " que"
+      },
+      {
+        "start": 30.28,
+        "end": 30.54,
+        "text": " gera"
+      },
+      {
+        "start": 30.54,
+        "end": 31.12,
+        "text": " milhar"
+      },
+      {
+        "start": 31.12,
+        "end": 31.22,
+        "text": " e"
+      },
+      {
+        "start": 31.22,
+        "end": 31.68,
+        "text": " usando"
+      },
+      {
+        "start": 31.68,
+        "end": 31.88,
+        "text": " a"
+      },
+      {
+        "start": 31.88,
+        "end": 32.26,
+        "text": " soma"
+      },
+      {
+        "start": 32.26,
+        "end": 32.36,
+        "text": " das"
+      },
+      {
+        "start": 32.36,
+        "end": 32.96,
+        "text": " loterias."
+      }
+    ]
+  },
+  {
+    "start": 33.52,
+    "end": 36.78,
+    "text": " Se você quer pegar milhar na cabeça ainda hoje,",
+    "words": [
+      {
+        "start": 33.52,
+        "end": 34.26,
+        "text": " Se"
+      },
+      {
+        "start": 34.26,
+        "end": 34.48,
+        "text": " você"
+      },
+      {
+        "start": 34.48,
+        "end": 34.66,
+        "text": " quer"
+      },
+      {
+        "start": 34.66,
+        "end": 34.98,
+        "text": " pegar"
+      },
+      {
+        "start": 34.98,
+        "end": 35.44,
+        "text": " milhar"
+      },
+      {
+        "start": 35.44,
+        "end": 35.56,
+        "text": " na"
+      },
+      {
+        "start": 35.56,
+        "end": 35.98,
+        "text": " cabeça"
+      },
+      {
+        "start": 35.98,
+        "end": 36.3,
+        "text": " ainda"
+      },
+      {
+        "start": 36.3,
+        "end": 36.78,
+        "text": " hoje,"
+      }
+    ]
+  },
+  {
+    "start": 37.24,
+    "end": 41.92,
+    "text": " deixei uma aula gratuita te explicando tudo no botão aí na tela.",
+    "words": [
+      {
+        "start": 37.24,
+        "end": 37.82,
+        "text": " deixei"
+      },
+      {
+        "start": 37.82,
+        "end": 37.98,
+        "text": " uma"
+      },
+      {
+        "start": 37.98,
+        "end": 38.26,
+        "text": " aula"
+      },
+      {
+        "start": 38.26,
+        "end": 39.16,
+        "text": " gratuita"
+      },
+      {
+        "start": 39.16,
+        "end": 39.36,
+        "text": " te"
+      },
+      {
+        "start": 39.36,
+        "end": 39.94,
+        "text": " explicando"
+      },
+      {
+        "start": 39.94,
+        "end": 40.3,
+        "text": " tudo"
+      },
+      {
+        "start": 40.3,
+        "end": 40.72,
+        "text": " no"
+      },
+      {
+        "start": 40.72,
+        "end": 41.2,
+        "text": " botão"
+      },
+      {
+        "start": 41.2,
+        "end": 41.36,
+        "text": " aí"
+      },
+      {
+        "start": 41.36,
+        "end": 41.5,
+        "text": " na"
+      },
+      {
+        "start": 41.5,
+        "end": 41.92,
+        "text": " tela."
+      }
+    ]
+  },
+  {
+    "start": 42.56,
+    "end": 46.74,
+    "text": " Se ainda estiver disponível, é só tocar em cima, se não.",
+    "words": [
+      {
+        "start": 42.56,
+        "end": 42.62,
+        "text": " Se"
+      },
+      {
+        "start": 42.62,
+        "end": 42.82,
+        "text": " ainda"
+      },
+      {
+        "start": 42.82,
+        "end": 43.14,
+        "text": " estiver"
+      },
+      {
+        "start": 43.14,
+        "end": 44.0,
+        "text": " disponível,"
+      },
+      {
+        "start": 44.4,
+        "end": 44.54,
+        "text": " é"
+      },
+      {
+        "start": 44.54,
+        "end": 44.8,
+        "text": " só"
+      },
+      {
+        "start": 44.8,
+        "end": 45.1,
+        "text": " tocar"
+      },
+      {
+        "start": 45.1,
+        "end": 45.3,
+        "text": " em"
+      },
+      {
+        "start": 45.3,
+        "end": 45.7,
+        "text": " cima,"
+      },
+      {
+        "start": 46.2,
+        "end": 46.48,
+        "text": " se"
+      },
+      {
+        "start": 46.48,
+        "end": 46.74,
+        "text": " não."
+      }
+    ]
+  },
+  {
+    "start": 47.34,
+    "end": 48.06,
+    "text": " Sinto muito.",
+    "words": [
+      {
+        "start": 47.34,
+        "end": 47.78,
+        "text": " Sinto"
+      },
+      {
+        "start": 47.78,
+        "end": 48.06,
+        "text": " muito."
+      }
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "mulher": {
+    "duration": 40.266667,
+    "resolution": [
+      1080,
+      1920
+    ],
+    "frames": 1208,
+    "fps": "30/1",
+    "codecs": [
+      "h264",
+      "aac"
+    ],
+    "fullDecode": "passed",
+    "lipSync": false,
+    "visualReview": "passed",
+    "integratedLUFS": -17.9,
+    "truePeakDBFS": -1.5
+  },
+  "senhor": {
+    "duration": 40.866667,
+    "resolution": [
+      1080,
+      1920
+    ],
+    "frames": 1226,
+    "fps": "30/1",
+    "codecs": [
+      "h264",
+      "aac"
+    ],
+    "fullDecode": "passed",
+    "lipSync": false,
+    "visualReview": "passed",
+    "integratedLUFS": -17.5,
+    "truePeakDBFS": -1.5
+  }
+}

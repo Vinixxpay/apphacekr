@@ -1,0 +1,5 @@
+__pycache__/
+public/audio/*-fit.wav
+public/audio/*-[0-9][0-9].wav
+input/
+work/
