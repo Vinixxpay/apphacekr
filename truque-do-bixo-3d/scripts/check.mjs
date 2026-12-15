@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';import fs from 'node:fs';import{uiState,TIGER4,TIGER8,LION8,LION_NEW}from'../src/ui.js';
+const script=JSON.parse(fs.readFileSync('data/script.json','utf8'));const timeline=JSON.parse(fs.readFileSync('data/timeline.json','utf8'));const jaw=JSON.parse(fs.readFileSync('data/jaw.json','utf8'));const words=JSON.parse(fs.readFileSync('data/words.json','utf8'));
+assert.equal(script.opening,'Eu não posso aparecer, pois os bicheiros não querem que você saiba desse segredo.');assert.equal(timeline.utterances[0].text,script.opening);assert.equal(script.duration,60);assert.deepEqual(TIGER4,['3285','0786','5487','9188']);
+for(const a of [TIGER4,TIGER8,LION8,LION_NEW])for(const n of a)assert.match(n,/^\d{4}$/);
+for(const a of [LION8,LION_NEW])for(const n of a)assert.ok(['61','62','63','64'].includes(n.slice(-2)));
+assert.equal(uiState(23).quantity,4);assert.equal(uiState(25).quantity,8);assert.equal(uiState(29).animal,'Leão');assert.ok(uiState(40).toast);assert.ok(uiState(45).share);assert.equal(uiState(18).numbers[1],'0786');
+assert.equal(uiState(15.5).numbers.length,0);assert.equal(uiState(15.5).animal,null);
+for(let f=492;f<1440;f++){let t=f/30,s=uiState(t);assert.equal(s.numbers.length,s.quantity);for(let n of s.numbers)assert.match(n,/^\d{4}$/);if(s.animal==='Leão')for(let n of s.numbers)assert.ok(['61','62','63','64'].includes(n.slice(-2)));}
+for(const a of ['tiger','lion']){assert.equal(jaw[a].length,1800);assert.ok(jaw[a].every(v=>v>=0&&v<=1));for(const u of timeline.utterances.filter(u=>u.actor===a)){assert.ok(u.end<=u.start+u.window+.1);assert.ok(Math.max(...jaw[a].slice(Math.floor(u.start*30),Math.ceil(u.end*30)))>.25);}}
+for(const u of timeline.utterances){const said=words.filter(w=>w.utterance===timeline.utterances.indexOf(u)).map(w=>w.text).join(' ');assert.equal(said,u.text);}
+assert.ok(fs.readFileSync('src/Main.jsx','utf8').includes('Gera combinações. Não prevê resultados.'));const report={duration:60,fps:30,frames:1800,openingExact:true,leadingZeroPreserved:true,lionSuffixesValid:true,quantityAndButtonStates:'passed',captionScriptExact:true,lipRigFollowsActorAudio:true};fs.writeFileSync('data/checks.json',JSON.stringify(report,null,2)+'\n');console.log(report);

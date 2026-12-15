@@ -1,0 +1,737 @@
+[
+  {
+    "text": "Eu",
+    "start": 0.65,
+    "end": 0.705,
+    "actor": "tiger",
+    "utterance": 0
+  },
+  {
+    "text": "não",
+    "start": 0.76,
+    "end": 0.9,
+    "actor": "tiger",
+    "utterance": 0
+  },
+  {
+    "text": "posso",
+    "start": 0.9,
+    "end": 1.2,
+    "actor": "tiger",
+    "utterance": 0
+  },
+  {
+    "text": "aparecer,",
+    "start": 1.2,
+    "end": 1.76,
+    "actor": "tiger",
+    "utterance": 0
+  },
+  {
+    "text": "pois",
+    "start": 2.04,
+    "end": 2.2,
+    "actor": "tiger",
+    "utterance": 0
+  },
+  {
+    "text": "os",
+    "start": 2.2,
+    "end": 2.34,
+    "actor": "tiger",
+    "utterance": 0
+  },
+  {
+    "text": "bicheiros",
+    "start": 2.34,
+    "end": 2.82,
+    "actor": "tiger",
+    "utterance": 0
+  },
+  {
+    "text": "não",
+    "start": 2.82,
+    "end": 3.06,
+    "actor": "tiger",
+    "utterance": 0
+  },
+  {
+    "text": "querem",
+    "start": 3.06,
+    "end": 3.42,
+    "actor": "tiger",
+    "utterance": 0
+  },
+  {
+    "text": "que",
+    "start": 3.42,
+    "end": 3.64,
+    "actor": "tiger",
+    "utterance": 0
+  },
+  {
+    "text": "você",
+    "start": 3.64,
+    "end": 3.88,
+    "actor": "tiger",
+    "utterance": 0
+  },
+  {
+    "text": "saiba",
+    "start": 3.88,
+    "end": 4.32,
+    "actor": "tiger",
+    "utterance": 0
+  },
+  {
+    "text": "desse",
+    "start": 4.32,
+    "end": 4.54,
+    "actor": "tiger",
+    "utterance": 0
+  },
+  {
+    "text": "segredo.",
+    "start": 4.54,
+    "end": 5.08,
+    "actor": "tiger",
+    "utterance": 0
+  },
+  {
+    "text": "Sabe",
+    "start": 7.25,
+    "end": 7.48,
+    "actor": "tiger",
+    "utterance": 1
+  },
+  {
+    "text": "quando",
+    "start": 7.48,
+    "end": 7.72,
+    "actor": "tiger",
+    "utterance": 1
+  },
+  {
+    "text": "você",
+    "start": 7.72,
+    "end": 8.04,
+    "actor": "tiger",
+    "utterance": 1
+  },
+  {
+    "text": "já",
+    "start": 8.04,
+    "end": 8.26,
+    "actor": "tiger",
+    "utterance": 1
+  },
+  {
+    "text": "escolheu",
+    "start": 8.26,
+    "end": 8.72,
+    "actor": "tiger",
+    "utterance": 1
+  },
+  {
+    "text": "o",
+    "start": 8.72,
+    "end": 8.78,
+    "actor": "tiger",
+    "utterance": 1
+  },
+  {
+    "text": "bicho,",
+    "start": 8.78,
+    "end": 9.1,
+    "actor": "tiger",
+    "utterance": 1
+  },
+  {
+    "text": "mas",
+    "start": 9.38,
+    "end": 9.52,
+    "actor": "tiger",
+    "utterance": 1
+  },
+  {
+    "text": "ainda",
+    "start": 9.52,
+    "end": 9.78,
+    "actor": "tiger",
+    "utterance": 1
+  },
+  {
+    "text": "tem",
+    "start": 9.78,
+    "end": 10.04,
+    "actor": "tiger",
+    "utterance": 1
+  },
+  {
+    "text": "que",
+    "start": 10.04,
+    "end": 10.18,
+    "actor": "tiger",
+    "utterance": 1
+  },
+  {
+    "text": "montar",
+    "start": 10.18,
+    "end": 10.56,
+    "actor": "tiger",
+    "utterance": 1
+  },
+  {
+    "text": "milhar",
+    "start": 10.56,
+    "end": 10.9,
+    "actor": "tiger",
+    "utterance": 1
+  },
+  {
+    "text": "por",
+    "start": 10.9,
+    "end": 11.12,
+    "actor": "tiger",
+    "utterance": 1
+  },
+  {
+    "text": "milhar?",
+    "start": 11.12,
+    "end": 11.58,
+    "actor": "tiger",
+    "utterance": 1
+  },
+  {
+    "text": "Olha",
+    "start": 12.15,
+    "end": 12.36,
+    "actor": "lion",
+    "utterance": 2
+  },
+  {
+    "text": "como",
+    "start": 12.36,
+    "end": 12.68,
+    "actor": "lion",
+    "utterance": 2
+  },
+  {
+    "text": "eu",
+    "start": 12.68,
+    "end": 12.84,
+    "actor": "lion",
+    "utterance": 2
+  },
+  {
+    "text": "faço",
+    "start": 12.84,
+    "end": 13.14,
+    "actor": "lion",
+    "utterance": 2
+  },
+  {
+    "text": "no",
+    "start": 13.14,
+    "end": 13.42,
+    "actor": "lion",
+    "utterance": 2
+  },
+  {
+    "text": "Truque",
+    "start": 13.42,
+    "end": 13.78,
+    "actor": "lion",
+    "utterance": 2
+  },
+  {
+    "text": "do",
+    "start": 13.78,
+    "end": 13.92,
+    "actor": "lion",
+    "utterance": 2
+  },
+  {
+    "text": "Bixo.",
+    "start": 13.92,
+    "end": 14.3,
+    "actor": "lion",
+    "utterance": 2
+  },
+  {
+    "text": "Eu",
+    "start": 15.35,
+    "end": 15.5,
+    "actor": "lion",
+    "utterance": 3
+  },
+  {
+    "text": "escolho",
+    "start": 15.5,
+    "end": 15.86,
+    "actor": "lion",
+    "utterance": 3
+  },
+  {
+    "text": "o",
+    "start": 15.86,
+    "end": 16.0,
+    "actor": "lion",
+    "utterance": 3
+  },
+  {
+    "text": "bicho",
+    "start": 16.0,
+    "end": 16.32,
+    "actor": "lion",
+    "utterance": 3
+  },
+  {
+    "text": "e",
+    "start": 16.32,
+    "end": 16.6,
+    "actor": "lion",
+    "utterance": 3
+  },
+  {
+    "text": "as",
+    "start": 16.6,
+    "end": 16.74,
+    "actor": "lion",
+    "utterance": 3
+  },
+  {
+    "text": "milhares",
+    "start": 16.74,
+    "end": 17.18,
+    "actor": "lion",
+    "utterance": 3
+  },
+  {
+    "text": "aparecem",
+    "start": 17.18,
+    "end": 17.76,
+    "actor": "lion",
+    "utterance": 3
+  },
+  {
+    "text": "na",
+    "start": 17.76,
+    "end": 17.96,
+    "actor": "lion",
+    "utterance": 3
+  },
+  {
+    "text": "hora.",
+    "start": 17.96,
+    "end": 18.24,
+    "actor": "lion",
+    "utterance": 3
+  },
+  {
+    "text": "Posso",
+    "start": 22,
+    "end": 22.24,
+    "actor": "lion",
+    "utterance": 4
+  },
+  {
+    "text": "gerar",
+    "start": 22.24,
+    "end": 22.54,
+    "actor": "lion",
+    "utterance": 4
+  },
+  {
+    "text": "quatro,",
+    "start": 22.54,
+    "end": 22.96,
+    "actor": "lion",
+    "utterance": 4
+  },
+  {
+    "text": "seis",
+    "start": 23.18,
+    "end": 23.36,
+    "actor": "lion",
+    "utterance": 4
+  },
+  {
+    "text": "ou",
+    "start": 23.36,
+    "end": 23.64,
+    "actor": "lion",
+    "utterance": 4
+  },
+  {
+    "text": "oito.",
+    "start": 23.64,
+    "end": 24.06,
+    "actor": "lion",
+    "utterance": 4
+  },
+  {
+    "text": "Se",
+    "start": 27.9,
+    "end": 28.02,
+    "actor": "lion",
+    "utterance": 5
+  },
+  {
+    "text": "eu",
+    "start": 28.02,
+    "end": 28.12,
+    "actor": "lion",
+    "utterance": 5
+  },
+  {
+    "text": "trocar",
+    "start": 28.12,
+    "end": 28.5,
+    "actor": "lion",
+    "utterance": 5
+  },
+  {
+    "text": "de",
+    "start": 28.5,
+    "end": 28.7,
+    "actor": "lion",
+    "utterance": 5
+  },
+  {
+    "text": "bicho,",
+    "start": 28.7,
+    "end": 29.1,
+    "actor": "lion",
+    "utterance": 5
+  },
+  {
+    "text": "a",
+    "start": 29.34,
+    "end": 29.42,
+    "actor": "lion",
+    "utterance": 5
+  },
+  {
+    "text": "lista",
+    "start": 29.42,
+    "end": 29.62,
+    "actor": "lion",
+    "utterance": 5
+  },
+  {
+    "text": "muda",
+    "start": 29.62,
+    "end": 29.98,
+    "actor": "lion",
+    "utterance": 5
+  },
+  {
+    "text": "também.",
+    "start": 29.98,
+    "end": 30.4,
+    "actor": "lion",
+    "utterance": 5
+  },
+  {
+    "text": "Quer",
+    "start": 34.4,
+    "end": 34.54,
+    "actor": "tiger",
+    "utterance": 6
+  },
+  {
+    "text": "outra",
+    "start": 34.54,
+    "end": 34.82,
+    "actor": "tiger",
+    "utterance": 6
+  },
+  {
+    "text": "lista?",
+    "start": 34.82,
+    "end": 35.28,
+    "actor": "tiger",
+    "utterance": 6
+  },
+  {
+    "text": "Gera",
+    "start": 35.5,
+    "end": 35.66,
+    "actor": "tiger",
+    "utterance": 6
+  },
+  {
+    "text": "de",
+    "start": 35.66,
+    "end": 35.88,
+    "actor": "tiger",
+    "utterance": 6
+  },
+  {
+    "text": "novo.",
+    "start": 35.88,
+    "end": 36.2,
+    "actor": "tiger",
+    "utterance": 6
+  },
+  {
+    "text": "Gostou",
+    "start": 38.35,
+    "end": 38.7,
+    "actor": "tiger",
+    "utterance": 7
+  },
+  {
+    "text": "dessa?",
+    "start": 38.7,
+    "end": 39.04,
+    "actor": "tiger",
+    "utterance": 7
+  },
+  {
+    "text": "Copia",
+    "start": 39.26,
+    "end": 39.5,
+    "actor": "tiger",
+    "utterance": 7
+  },
+  {
+    "text": "tudo",
+    "start": 39.5,
+    "end": 39.72,
+    "actor": "tiger",
+    "utterance": 7
+  },
+  {
+    "text": "de",
+    "start": 39.72,
+    "end": 39.9,
+    "actor": "tiger",
+    "utterance": 7
+  },
+  {
+    "text": "uma",
+    "start": 39.9,
+    "end": 40.02,
+    "actor": "tiger",
+    "utterance": 7
+  },
+  {
+    "text": "vez",
+    "start": 40.02,
+    "end": 40.4,
+    "actor": "tiger",
+    "utterance": 7
+  },
+  {
+    "text": "ou",
+    "start": 43,
+    "end": 43.14,
+    "actor": "tiger",
+    "utterance": 8
+  },
+  {
+    "text": "abre",
+    "start": 43.14,
+    "end": 43.38,
+    "actor": "tiger",
+    "utterance": 8
+  },
+  {
+    "text": "no",
+    "start": 43.38,
+    "end": 43.56,
+    "actor": "tiger",
+    "utterance": 8
+  },
+  {
+    "text": "WhatsApp",
+    "start": 43.56,
+    "end": 43.96,
+    "actor": "tiger",
+    "utterance": 8
+  },
+  {
+    "text": "com",
+    "start": 43.96,
+    "end": 44.32,
+    "actor": "tiger",
+    "utterance": 8
+  },
+  {
+    "text": "os",
+    "start": 44.32,
+    "end": 44.46,
+    "actor": "tiger",
+    "utterance": 8
+  },
+  {
+    "text": "números",
+    "start": 44.46,
+    "end": 44.74,
+    "actor": "tiger",
+    "utterance": 8
+  },
+  {
+    "text": "prontos.",
+    "start": 44.74,
+    "end": 45.42,
+    "actor": "tiger",
+    "utterance": 8
+  },
+  {
+    "text": "Abra",
+    "start": 48.6,
+    "end": 48.81,
+    "actor": "lion",
+    "utterance": 9
+  },
+  {
+    "text": "o",
+    "start": 48.81,
+    "end": 48.89,
+    "actor": "lion",
+    "utterance": 9
+  },
+  {
+    "text": "Truque",
+    "start": 48.89,
+    "end": 49.15,
+    "actor": "lion",
+    "utterance": 9
+  },
+  {
+    "text": "do",
+    "start": 49.15,
+    "end": 49.27,
+    "actor": "lion",
+    "utterance": 9
+  },
+  {
+    "text": "Bixo,",
+    "start": 49.27,
+    "end": 49.67,
+    "actor": "lion",
+    "utterance": 9
+  },
+  {
+    "text": "toque",
+    "start": 49.93,
+    "end": 50.23,
+    "actor": "lion",
+    "utterance": 9
+  },
+  {
+    "text": "no",
+    "start": 50.23,
+    "end": 50.37,
+    "actor": "lion",
+    "utterance": 9
+  },
+  {
+    "text": "seu",
+    "start": 50.37,
+    "end": 50.49,
+    "actor": "lion",
+    "utterance": 9
+  },
+  {
+    "text": "bicho",
+    "start": 50.49,
+    "end": 50.93,
+    "actor": "lion",
+    "utterance": 9
+  },
+  {
+    "text": "e",
+    "start": 50.93,
+    "end": 51.09,
+    "actor": "lion",
+    "utterance": 9
+  },
+  {
+    "text": "gere",
+    "start": 51.09,
+    "end": 51.29,
+    "actor": "lion",
+    "utterance": 9
+  },
+  {
+    "text": "suas",
+    "start": 51.29,
+    "end": 51.53,
+    "actor": "lion",
+    "utterance": 9
+  },
+  {
+    "text": "milhares.",
+    "start": 51.53,
+    "end": 52.21,
+    "actor": "lion",
+    "utterance": 9
+  },
+  {
+    "text": "Escolheu",
+    "start": 54.1,
+    "end": 54.51,
+    "actor": "tiger",
+    "utterance": 10
+  },
+  {
+    "text": "o",
+    "start": 54.51,
+    "end": 54.61,
+    "actor": "tiger",
+    "utterance": 10
+  },
+  {
+    "text": "bicho?",
+    "start": 54.61,
+    "end": 54.89,
+    "actor": "tiger",
+    "utterance": 10
+  },
+  {
+    "text": "Pronto.",
+    "start": 55.01,
+    "end": 55.23,
+    "actor": "tiger",
+    "utterance": 10
+  },
+  {
+    "text": "O",
+    "start": 55.51,
+    "end": 55.545,
+    "actor": "tiger",
+    "utterance": 10
+  },
+  {
+    "text": "resto",
+    "start": 55.53,
+    "end": 55.81,
+    "actor": "tiger",
+    "utterance": 10
+  },
+  {
+    "text": "o",
+    "start": 55.81,
+    "end": 55.845,
+    "actor": "tiger",
+    "utterance": 10
+  },
+  {
+    "text": "gerador",
+    "start": 55.81,
+    "end": 56.29,
+    "actor": "tiger",
+    "utterance": 10
+  },
+  {
+    "text": "monta.",
+    "start": 56.29,
+    "end": 56.77,
+    "actor": "tiger",
+    "utterance": 10
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "utterance": 0,
+    "matched": 13,
+    "expected": 14
+  },
+  {
+    "utterance": 1,
+    "matched": 15,
+    "expected": 15
+  },
+  {
+    "utterance": 2,
+    "matched": 8,
+    "expected": 8
+  },
+  {
+    "utterance": 3,
+    "matched": 10,
+    "expected": 10
+  },
+  {
+    "utterance": 4,
+    "matched": 6,
+    "expected": 6
+  },
+  {
+    "utterance": 5,
+    "matched": 9,
+    "expected": 9
+  },
+  {
+    "utterance": 6,
+    "matched": 6,
+    "expected": 6
+  },
+  {
+    "utterance": 7,
+    "matched": 7,
+    "expected": 7
+  },
+  {
+    "utterance": 8,
+    "matched": 8,
+    "expected": 8
+  },
+  {
+    "utterance": 9,
+    "matched": 13,
+    "expected": 13
+  },
+  {
+    "utterance": 10,
+    "matched": 8,
+    "expected": 9
+  }
+]

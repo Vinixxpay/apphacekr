@@ -1,0 +1,21 @@
+{
+  "name": "truque-do-bixo-3d",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.jsx --browser-executable=/usr/bin/chromium",
+    "render": "node scripts/render.mjs",
+    "check": "node scripts/check.mjs",
+    "stills": "node scripts/render.mjs stills",
+    "preview": "node scripts/render.mjs preview"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.537",
+    "@remotion/player": "4.0.537",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "remotion": "4.0.537",
+    "three": "0.180.0"
+  },
+  "type": "module"
+}

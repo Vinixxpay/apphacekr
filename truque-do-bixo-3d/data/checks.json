@@ -1,0 +1,11 @@
+{
+  "duration": 60,
+  "fps": 30,
+  "frames": 1800,
+  "openingExact": true,
+  "leadingZeroPreserved": true,
+  "lionSuffixesValid": true,
+  "quantityAndButtonStates": "passed",
+  "captionScriptExact": true,
+  "lipRigFollowsActorAudio": true
+}
